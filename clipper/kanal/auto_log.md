@@ -75,3 +75,5 @@
 - VOD 2939354041 (zarbex, GTA 6): 3 Clips (Bewertung je 6). TikTok geplant 30.11. 13/17/21 Uhr. YouTube nur Entwurf (Kanal voll: 10 geplante Posts).
 - VOD 2942201976-14400 (dhalucard): Analyse fehlgeschlagen (ffmpeg Audio-Konvertierung, Exit 234) – übersprungen.
 - OpenAI-Whisper-Key abgelaufen (401), lokales Whisper genutzt.
+
+- 2026-11-29: TikTok-Vorrat 6 Posts geplant -> keine neue Analyse; aufraeumen/hochladen ohne Aenderung.
