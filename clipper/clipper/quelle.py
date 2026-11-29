@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import re
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -76,10 +77,14 @@ def _hls_abschnitt(url: str, fmt: str, start: float, ende: float | None, ziel: P
     t = subprocess.run(["curl", "-sSfL", m3u8], capture_output=True, text=True, encoding="utf-8", errors="replace")
     if t.returncode != 0:
         return False
-    segmente, pos, dauer = [], 0.0, None
+    segmente, pos, dauer, init = [], 0.0, None, None
     for zeile in t.stdout.splitlines():
         zeile = zeile.strip()
-        if zeile.startswith("#EXTINF:"):
+        if zeile.startswith("#EXT-X-MAP:"):
+            mm = re.search(r'URI="([^"]+)"', zeile)
+            if mm:
+                init = urllib.parse.urljoin(m3u8, mm.group(1))
+        elif zeile.startswith("#EXTINF:"):
             dauer = float(zeile[8:].split(",")[0])
         elif zeile and not zeile.startswith("#") and dauer is not None:
             segmente.append((pos, dauer, urllib.parse.urljoin(m3u8, zeile)))
@@ -90,8 +95,10 @@ def _hls_abschnitt(url: str, fmt: str, start: float, ende: float | None, ziel: P
     if not wahl:
         return False
     liste = ziel.parent / (ziel.stem + "_teil.m3u8")
-    zeilen = ["#EXTM3U", "#EXT-X-VERSION:3", "#EXT-X-PLAYLIST-TYPE:VOD",
+    zeilen = ["#EXTM3U", "#EXT-X-VERSION:6", "#EXT-X-PLAYLIST-TYPE:VOD",
               f"#EXT-X-TARGETDURATION:{int(max(sg[1] for sg in wahl)) + 1}", "#EXT-X-MEDIA-SEQUENCE:0"]
+    if init:
+        zeilen.append(f'#EXT-X-MAP:URI="{init}"')
     for _, d, u in wahl:
         zeilen += [f"#EXTINF:{d:.3f},", u]
     zeilen.append("#EXT-X-ENDLIST")

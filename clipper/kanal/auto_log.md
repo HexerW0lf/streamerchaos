@@ -77,3 +77,9 @@
 - OpenAI-Whisper-Key abgelaufen (401), lokales Whisper genutzt.
 
 - 2026-11-29: TikTok-Vorrat 6 Posts geplant -> keine neue Analyse; aufraeumen/hochladen ohne Aenderung.
+
+## Automatik-Lauf 2026-11-29
+- OpenAI-Key abgelaufen (401), lokales Whisper genutzt.
+- Fix in quelle.py: HLS-Teilplaylist enthielt kein EXT-X-MAP (fMP4), Clips hatten kein Video.
+- VOD 2943155231 (dhalucard): 3 Clips, alle Bewertung 5 -> nur Entwurf (6 Buffer-Drafts).
+- Zarbex 2939354041-14400 nicht analysiert (Zeit/Whisper-Absturz beim ersten Versuch).
