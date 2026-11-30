@@ -83,3 +83,4 @@
 - Fix in quelle.py: HLS-Teilplaylist enthielt kein EXT-X-MAP (fMP4), Clips hatten kein Video.
 - VOD 2943155231 (dhalucard): 3 Clips, alle Bewertung 5 -> nur Entwurf (6 Buffer-Drafts).
 - Zarbex 2939354041-14400 nicht analysiert (Zeit/Whisper-Absturz beim ersten Versuch).
+- 2026-11-30: 2 VODs analysiert (dhalucard, rewinside), je 1 Clip Bewertung 5 → nur Entwurf (4 Buffer-Drafts). YouTube-Kanal voll (10 geplant), TikTok 3 geplant.
