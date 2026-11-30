@@ -84,3 +84,4 @@
 - VOD 2943155231 (dhalucard): 3 Clips, alle Bewertung 5 -> nur Entwurf (6 Buffer-Drafts).
 - Zarbex 2939354041-14400 nicht analysiert (Zeit/Whisper-Absturz beim ersten Versuch).
 - 2026-11-30: 2 VODs analysiert (dhalucard, rewinside), je 1 Clip Bewertung 5 → nur Entwurf (4 Buffer-Drafts). YouTube-Kanal voll (10 geplant), TikTok 3 geplant.
+- 2026-11-30 (2. Lauf): Whisper-Install repariert (av neu installiert). VOD 2944223890-14400 (dhalucard, Arkheron): 2 Clips Bewertung 5 -> nur Entwurf (4 Buffer-Drafts). 2941406673-14400 (rewinside) nicht analysiert (schon zuvor erledigt/Limit).
