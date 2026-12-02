@@ -92,3 +92,9 @@
 - 2 VODs (dhalucard 2946053141-0, rewinside 2946225354-0); OpenAI-Key abgelaufen -> lokales Whisper.
 - TikTok: 3 geplant, 1 Entwurf. YouTube: nur 1 geplant (Kanal bei 10 Posts voll), 3 Entwürfe (YT-Clips rewinside x2, dhalucard 02).
 - Buffer-Posts YouTube-Entwürfe können später manuell eingeplant werden (YT-Zeiten 09.12. 19:00 / 10.12. 13:00).
+
+## Lauf 2026-12-02
+- 2 VODs analysiert (Dhalucard 2946053141-14400, Rewinside 2946225354-14400), je 2 Clips.
+- Geplant (online): 2x TikTok + 1x YouTube (Dhalucard-Entscheidung, Bewertung 6) bzw. TikTok-only (Werwolf, Bewertung 6).
+- Entwurf: Clips mit Bewertung 5 (beide Kanäle) sowie YouTube-Post des Werwolf-Clips (YouTube-Kanal mit 10 geplanten Posts voll).
+- OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
