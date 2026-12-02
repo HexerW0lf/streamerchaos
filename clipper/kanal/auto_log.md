@@ -87,3 +87,8 @@
 - 2026-11-30 (2. Lauf): Whisper-Install repariert (av neu installiert). VOD 2944223890-14400 (dhalucard, Arkheron): 2 Clips Bewertung 5 -> nur Entwurf (4 Buffer-Drafts). 2941406673-14400 (rewinside) nicht analysiert (schon zuvor erledigt/Limit).
 - 2026-12-01: 2 VODs (dhalucard, zarbex), 3 Clips geplant (TikTok+YouTube), 3 Entwürfe (Bewertung 5). Whisper-OpenAI-Key abgelaufen (401), lokales Whisper genutzt.
 - 2026-12-01: 2 VODs (Dhalucard TTT, Zarbex GTA6). 3 Clips geplant (TikTok), YouTube nur 2 geplant (Kanal fast voll, 10er-Limit), Bunker-Clip YouTube als Entwurf; 2 Clips nur Entwurf (Bewertung 5). OpenAI-Whisper-Key abgelaufen (401), lokales Whisper genutzt.
+
+## 2026-12-02
+- 2 VODs (dhalucard 2946053141-0, rewinside 2946225354-0); OpenAI-Key abgelaufen -> lokales Whisper.
+- TikTok: 3 geplant, 1 Entwurf. YouTube: nur 1 geplant (Kanal bei 10 Posts voll), 3 Entwürfe (YT-Clips rewinside x2, dhalucard 02).
+- Buffer-Posts YouTube-Entwürfe können später manuell eingeplant werden (YT-Zeiten 09.12. 19:00 / 10.12. 13:00).
