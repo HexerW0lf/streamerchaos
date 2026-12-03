@@ -98,3 +98,8 @@
 - Geplant (online): 2x TikTok + 1x YouTube (Dhalucard-Entscheidung, Bewertung 6) bzw. TikTok-only (Werwolf, Bewertung 6).
 - Entwurf: Clips mit Bewertung 5 (beide Kanäle) sowie YouTube-Post des Werwolf-Clips (YouTube-Kanal mit 10 geplanten Posts voll).
 - OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
+
+## Lauf 2026-12-03
+- Analysiert: Shlorox 2946991824-0 (2 Clips, Bewertung 6), MckyTV 2945489311-0 (1 Clip, Bewertung 5 -> Entwurf).
+- Shlorox Clip 1: TikTok + YouTube geplant. Clip 2: TikTok geplant, YouTube nur Entwurf (YouTube-Kanal voll: 10 geplante Posts).
+- OpenAI-Whisper-Key abgelaufen (401), lokales Whisper benutzt.
