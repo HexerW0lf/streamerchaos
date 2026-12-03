@@ -103,3 +103,6 @@
 - Analysiert: Shlorox 2946991824-0 (2 Clips, Bewertung 6), MckyTV 2945489311-0 (1 Clip, Bewertung 5 -> Entwurf).
 - Shlorox Clip 1: TikTok + YouTube geplant. Clip 2: TikTok geplant, YouTube nur Entwurf (YouTube-Kanal voll: 10 geplante Posts).
 - OpenAI-Whisper-Key abgelaufen (401), lokales Whisper benutzt.
+
+## Lauf 2026-12-03
+TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
