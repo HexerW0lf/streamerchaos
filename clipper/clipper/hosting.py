@@ -1,7 +1,7 @@
 """Clips öffentlich bereitstellen: Branch `clips` im GitHub-Repo, Abruf über raw.githubusercontent.com.
 
-Der Branch wird bei jedem Push neu erzeugt (ein einziger Commit), damit das Repo nicht wächst.
-Metricool lädt das Video beim Einplanen von dieser URL.
+Der Branch hat immer nur einen Commit, damit das Repo nicht wächst. Videos früherer Läufe bleiben
+erhalten, bis ihr Ordner aufgeräumt ist. Buffer lädt das Video erst zur Post-Zeit von dieser URL.
 """
 
 from __future__ import annotations
@@ -43,30 +43,47 @@ def _git(*args: str, cwd: Path = ROOT) -> str:
 
 
 def push() -> int:
-    """Spiegelt veroeffentlichen/ in den Branch `clips` und pusht ihn (force)."""
+    """Bringt veroeffentlichen/ in den Branch `clips` und pusht ihn (force, ein einziger Commit).
+
+    Wichtig: Die Cloud läuft jedes Mal in einem frischen Container und hat nur die Videos des
+    aktuellen Laufs. Darum wird vom bestehenden Branch ausgegangen: Videos früherer Läufe bleiben
+    erhalten, solange ihr Ordner noch in veroeffentlichen/ steht (Buffer holt sie erst beim Posten).
+    Ordner, die `auto aufraeumen` gelöscht hat, fliegen raus.
+    """
     dateien = [p for p in VEROEFF.rglob("*") if p.is_file() and p.suffix in (".mp4", ".json")]
+    ordner_aktiv = {p.name for p in VEROEFF.iterdir() if p.is_dir()} if VEROEFF.is_dir() else set()
     if ARBEITSKOPIE.exists():
         try:
             _git("worktree", "remove", "--force", str(ARBEITSKOPIE))
         except RuntimeError:
             shutil.rmtree(ARBEITSKOPIE, ignore_errors=True)
             _git("worktree", "prune")
-    _git("worktree", "add", "--detach", str(ARBEITSKOPIE))
     try:
-        _git("checkout", "--orphan", "clips-neu", cwd=ARBEITSKOPIE)
-        _git("rm", "-rf", "--quiet", ".", cwd=ARBEITSKOPIE)
+        _git("fetch", "-q", "origin", f"+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}")
+        basis = f"origin/{BRANCH}"
+    except RuntimeError:  # Branch gibt es noch nicht
+        basis = None
+    _git("worktree", "add", "--detach", str(ARBEITSKOPIE), *([basis] if basis else []))
+    try:
+        # orphan: Dateien des alten Branches bleiben im Arbeitsbaum, Historie wird aber nicht länger
+        _git("checkout", "-q", "--orphan", "clips-neu", cwd=ARBEITSKOPIE)
+        if not basis:
+            _git("rm", "-rf", "--quiet", "--ignore-unmatch", ".", cwd=ARBEITSKOPIE)
         for p in ARBEITSKOPIE.iterdir():
-            if p.name != ".git":
+            if p.name in (".git", "README.md"):
+                continue
+            if not basis or not p.is_dir() or p.name not in ordner_aktiv:
                 shutil.rmtree(p) if p.is_dir() else p.unlink()
         for f in dateien:
             ziel = ARBEITSKOPIE / f.relative_to(VEROEFF)
             ziel.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(f, ziel)
-        (ARBEITSKOPIE / "README.md").write_text("Automatisch erzeugt: fertige Clips für Metricool.\n", encoding="utf-8")
+        (ARBEITSKOPIE / "README.md").write_text("Automatisch erzeugt: fertige Clips für Buffer.\n", encoding="utf-8")
         _git("add", "-A", cwd=ARBEITSKOPIE)
         _git("-c", "user.name=StreamerChaos Clipper", "-c", "user.email=clipper@users.noreply.github.com",
              "commit", "-q", "-m", "Clips aktualisieren", cwd=ARBEITSKOPIE)
         _git("push", "-f", "origin", f"HEAD:refs/heads/{BRANCH}", cwd=ARBEITSKOPIE)
+        anzahl = sum(1 for p in ARBEITSKOPIE.rglob("*.mp4"))
     finally:
         try:
             _git("worktree", "remove", "--force", str(ARBEITSKOPIE))
@@ -76,4 +93,4 @@ def push() -> int:
             _git("branch", "-D", "clips-neu")
         except RuntimeError:
             pass
-    return len([f for f in dateien if f.suffix == ".mp4"])
+    return anzahl
