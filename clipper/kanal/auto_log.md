@@ -107,3 +107,6 @@
 ## Lauf 2026-12-03
 TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - 2026-12-04: Whisper-API-Key abgelaufen (401), lokales Whisper genutzt. VOD 2946991824 (Shlorox, Titel GTA VI, Inhalt aber anderes Spiel): 2 geplant, 1 Entwurf. Zweites VOD wegen Laufzeit nicht analysiert.
+
+## 2026-12-04
+- VOD 2941406673-14400 (rewinside, Quizshow, kein GTA): 2 Clips, TikTok geplant 06.12. 13:00/17:00. YouTube-Kanal voll (10), daher beide YouTube-Posts nur Entwurf. Zweiter Analyse-Slot nicht genutzt (TikTok-Vorrat jetzt 7). OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
