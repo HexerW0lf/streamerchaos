@@ -19,7 +19,7 @@ Alle Befehle im Ordner `clipper/` ausführen, mit `python3`. Lange Befehle im Hi
 - Nur Streamer aus `clipper/watchlist.toml` mit `aktiv = true` (vom Kanalbetreiber freigegeben).
 - Titel ehrlich: Spiel richtig benennen (kein „GTA 6“ bei anderem Spiel).
 - Keine Mails senden. Metricool nicht mehr benutzen. Von Buffer nur `get_account`, `list_channels`, `list_posts`,
-  `create_post` und `get_post` benutzen (nie `delete_post`, nie `mode: "shareNow"`).
+  `create_post`, `edit_post` (nur für Nachholen) und `get_post` benutzen (nie `delete_post`, nie `mode: "shareNow"`).
 - Bei Fehlern: Schritt überspringen, am Ende kurz in `clipper/kanal/auto_log.md` notieren.
 
 - **Urheberrecht YouTube:** Shorts über 60 s mit Copyright-Anspruch (z. B. ContentView bei MontanaBlack) sperrt YouTube
@@ -28,8 +28,14 @@ Alle Befehle im Ordner `clipper/` ausführen, mit `python3`. Lange Befehle im Hi
 ## Ablauf
 
 1. **Offene Arbeit zuerst:** `python3 clipper.py auto status` → für jede ID unter `offen` beim angegebenen Schritt weitermachen (auswahl → Schritt 3, posten → Schritt 5).
-2. **Vorrat prüfen:** Mit Buffer `list_posts` (status `scheduled`) zählen. Sind bei TikTok schon 6 oder mehr Posts geplant,
-   in diesem Lauf **keine** neuen VODs analysieren (nur offene Arbeit fertig machen), weiter mit Schritt 8.
+2. **Nachholen (fehlgeschlagene Posts, Liste `clipper/kanal/nachholen.json`):** Mit Buffer `list_posts`
+   (status `scheduled`) je Kanal zählen. Frei = 10 − geplant (TikTok und YouTube getrennt).
+   `python3 clipper.py auto nachholen <frei_tiktok> <frei_youtube>` → Liste mit `id`, `kanal`, `dueAt`.
+   Für jeden Eintrag Buffer `edit_post` mit `postId` = `id`, `mode: "customScheduled"`, `dueAt` genau übernehmen
+   (sonst nichts ändern). Schlägt es fehl: `python3 clipper.py auto nachholen-zurueck <id>`.
+   **Vorrat prüfen:** Gibt es in `nachholen.json` noch TikTok-Einträge (`"kanal": "tiktok"`) mit `"status": "offen"`, oder sind bei TikTok
+   6 oder mehr Posts geplant, in diesem Lauf **keine** neuen VODs analysieren (nur offene Arbeit fertig machen),
+   weiter mit Schritt 8.
    **Neue VODs:** `python3 clipper.py auto neu` → die Liste ist schon nach Wichtigkeit sortiert (Deutsch vor Englisch, GTA zuerst).
    Für die ersten IDs (höchstens 2 pro Lauf, in der GTA-Woche höchstens 3, bevorzugt verschiedene Streamer):
    `python3 clipper.py auto analyse <ID>` (dauert ein paar Minuten).
@@ -63,6 +69,6 @@ Alle Befehle im Ordner `clipper/` ausführen, mit `python3`. Lange Befehle im Hi
    (Buffer lädt das Video erst beim Veröffentlichen; `aufraeumen` löscht Clips darum erst 1 Tag nach dem Post,
    Entwürfe nach 7 Tagen).
 9. **Speichern:** Änderungen an `clipper/kanal/auto_status.json`, `clipper/kanal/auto_log.md` und `clipper/veroeffentlichen/`
-   committen (`git add -A clipper/kanal clipper/veroeffentlichen`) und auf `main` pushen (Nachricht: „Automatik-Lauf <Datum>“). Wird der Push abgelehnt: `git pull --rebase origin main`,
+   committen (`git add -A clipper/kanal clipper/veroeffentlichen`, dazu gehört `kanal/nachholen.json`) und auf `main` pushen (Nachricht: „Automatik-Lauf <Datum>“). Wird der Push abgelehnt: `git pull --rebase origin main`,
    dann erneut `git push origin HEAD:main`. Nie nur auf einen `claude/...`-Branch pushen. Die `.mp4`-Dateien NICHT auf main committen (stehen in .gitignore).
 10. Kurze Zusammenfassung: wie viele VODs, wie viele Clips geplant (online), wie viele nur Entwurf, Fehler.

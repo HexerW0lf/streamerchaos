@@ -52,6 +52,8 @@ def push() -> int:
     """
     dateien = [p for p in VEROEFF.rglob("*") if p.is_file() and p.suffix in (".mp4", ".json")]
     ordner_aktiv = {p.name for p in VEROEFF.iterdir() if p.is_dir()} if VEROEFF.is_dir() else set()
+    from .auto import nachholen_ordner  # Videos für neu eingeplante, früher fehlgeschlagene Posts behalten
+    ordner_aktiv |= nachholen_ordner()
     if ARBEITSKOPIE.exists():
         try:
             _git("worktree", "remove", "--force", str(ARBEITSKOPIE))

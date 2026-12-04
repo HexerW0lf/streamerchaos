@@ -216,9 +216,57 @@ def _post_zeiten(anzahl: int, belegt: set[str], slots: tuple[str, ...]) -> list[
     return raus
 
 
-def _belegt(feld: str) -> set[str]:
-    """Schon vergebene Post-Zeiten (nur fest geplante Clips, keine Entwürfe/Fehler)."""
+NACHHOLEN = PROJEKT / "kanal" / "nachholen.json"
+
+
+def lade_nachholen() -> list[dict]:
+    """Fehlgeschlagene Buffer-Posts, die neu eingeplant werden (Buffer-Gratis: max. 10 geplante je Kanal)."""
+    return json.loads(NACHHOLEN.read_text(encoding="utf-8")) if NACHHOLEN.is_file() else []
+
+
+def speichere_nachholen(liste: list[dict]) -> None:
+    NACHHOLEN.write_text(json.dumps(liste, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def nachholen_ordner() -> set[str]:
+    """Ordner in veroeffentlichen/, deren Videos für Nachhol-Posts noch gebraucht werden."""
+    grenze = jetzt() - dt.timedelta(days=1)
     raus = set()
+    for n in lade_nachholen():
+        if n["status"] == "offen" or (n["status"] == "geplant" and dt.datetime.fromisoformat(n["zeit"]) >= grenze):
+            raus.add(n["pfad"].split("/")[0])
+    return raus
+
+
+def nachholen(frei_tiktok: int, frei_youtube: int) -> list[dict]:
+    """Die ältesten offenen Nachhol-Posts auf die nächsten freien Slots legen (so viele, wie in Buffer frei ist)."""
+    c = _cloud()
+    liste = lade_nachholen()
+    raus = []
+    for kanal, frei, feld, slots in (
+        ("tiktok", frei_tiktok, "zeit", c.get("post_uhrzeiten_tiktok", POST_UHRZEITEN_TIKTOK)),
+        ("youtube", frei_youtube, "zeit_youtube", c.get("post_uhrzeiten_youtube", POST_UHRZEITEN_YOUTUBE)),
+    ):
+        offen = [n for n in liste if n["kanal"] == kanal and n["status"] == "offen"][:max(0, frei)]
+        for n, z in zip(offen, _post_zeiten(len(offen), _belegt(feld), slots)):
+            n["status"], n["zeit"] = "geplant", z
+            raus.append({"id": n["id"], "kanal": kanal, "dueAt": z + _offset(z), "pfad": n["pfad"]})
+    speichere_nachholen(liste)
+    return raus
+
+
+def _offset(z: str) -> str:
+    if TZ is None:
+        return "+01:00"
+    o = dt.datetime.fromisoformat(z).replace(tzinfo=TZ).utcoffset()
+    h = int(o.total_seconds() // 3600)
+    return f"+{h:02d}:00"
+
+
+def _belegt(feld: str) -> set[str]:
+    """Schon vergebene Post-Zeiten (fest geplante Clips und Nachhol-Posts, keine Entwürfe/Fehler)."""
+    kanal = "youtube" if feld == "zeit_youtube" else "tiktok"
+    raus = {n["zeit"] for n in lade_nachholen() if n["kanal"] == kanal and n["status"] == "geplant" and n.get("zeit")}
     for p in alle_posts():
         if p.get("status") in ("entwurf", "fehler") or int(p.get("bewertung") or 0) < AUTO_POST_AB:
             continue
@@ -353,7 +401,7 @@ def aufraeumen() -> int:
                 return zeit < grenze - dt.timedelta(days=2)
             return False
 
-        if posts and all(fertig(p) for p in posts):
+        if posts and all(fertig(p) for p in posts) and f.parent.name not in nachholen_ordner():
             shutil.rmtree(f.parent)
             weg += 1
     return weg
@@ -393,6 +441,18 @@ def main(argv: list[str]) -> int:
         print(json.dumps(lade_status(), ensure_ascii=False, indent=1))
     elif befehl == "aufraeumen":
         print(f"{aufraeumen()} alte Ordner gelöscht")
+    elif befehl == "nachholen":
+        # auto nachholen <frei_tiktok> <frei_youtube>  -> Liste {id, kanal, dueAt}; danach Buffer edit_post
+        print(json.dumps(nachholen(int(rest[0]), int(rest[1])), ensure_ascii=False, indent=1))
+    elif befehl == "nachholen-zurueck":
+        # auto nachholen-zurueck <buffer-id> [fehler]  -> edit_post ging schief: wieder offen (oder aufgeben)
+        liste = lade_nachholen()
+        for n in liste:
+            if n["id"] == rest[0]:
+                n["status"] = rest[1] if len(rest) > 1 else "offen"
+                n.pop("zeit", None)
+        speichere_nachholen(liste)
+        print("ok")
     else:
         print(__doc__)
         return 1

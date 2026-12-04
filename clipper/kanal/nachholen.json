@@ -1,0 +1,195 @@
+[
+ {
+  "id": "6b0846bf10b5c45646b51fed",
+  "kanal": "youtube",
+  "pfad": "2940283974-14400/02_rumathra-sucht-den-weg-in-gta-_yt.mp4",
+  "alt": "2026-11-27T11:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0846bf83bf365a55b8add6",
+  "kanal": "youtube",
+  "pfad": "2940399650-0/01_rewinside-bewertet-gta-6-clips_yt.mp4",
+  "alt": "2026-11-27T17:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0a6ab870e80ae8f1d6f2e5",
+  "kanal": "tiktok",
+  "pfad": "2941273430-28800/01_zarbex-nach-dem-gta-6-finale-g.mp4",
+  "alt": "2026-11-29T12:00",
+  "status": "geplant",
+  "zeit": "2026-12-06T21:00:00"
+ },
+ {
+  "id": "6b0846c0ee9d307b372db051",
+  "kanal": "youtube",
+  "pfad": "2940399650-0/02_rewinside-testet-die-gta-6-com_yt.mp4",
+  "alt": "2026-11-29T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0a6ab823fb5b7700223f0c",
+  "kanal": "tiktok",
+  "pfad": "2941273430-28800/02_zarbex-platzt-bei-der-weihnach.mp4",
+  "alt": "2026-11-29T16:00",
+  "status": "geplant",
+  "zeit": "2026-12-07T13:00:00"
+ },
+ {
+  "id": "6b0846c1b2044ab9dfaf3fd6",
+  "kanal": "youtube",
+  "pfad": "2940687971-0/01_mckytv-staunt-ueber-154-000-in_yt.mp4",
+  "alt": "2026-11-29T18:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0a6ab9eada83daa6cbd1ef",
+  "kanal": "tiktok",
+  "pfad": "2941273430-28800/03_zarbex-und-der-chat-einkauf-80.mp4",
+  "alt": "2026-11-29T20:00",
+  "status": "geplant",
+  "zeit": "2026-12-07T17:00:00"
+ },
+ {
+  "id": "6b0ae7b5be536564e439320f",
+  "kanal": "tiktok",
+  "pfad": "2939354041-0/01_zarbex-geraet-in-gta-6-in-pani.mp4",
+  "alt": "2026-11-30T12:00",
+  "status": "geplant",
+  "zeit": "2026-12-07T21:00:00"
+ },
+ {
+  "id": "6b091b33e94385a8fd79d299",
+  "kanal": "youtube",
+  "pfad": "2941273430-0/01_er-ueberfaellt-die-falsche-ban_yt.mp4",
+  "alt": "2026-11-30T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0ae7b6be536564e4393249",
+  "kanal": "tiktok",
+  "pfad": "2939354041-0/02_zarbex-im-gta-6-chaos-alles-sc.mp4",
+  "alt": "2026-11-30T16:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b091b341fd46e62e7189567",
+  "kanal": "youtube",
+  "pfad": "2941273430-0/02_aus-versehen-in-die-luft-gespr_yt.mp4",
+  "alt": "2026-11-30T18:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0ae7b7b793a21e71ef431b",
+  "kanal": "tiktok",
+  "pfad": "2939354041-0/03_zarbex-wird-in-gta-6-von-einem.mp4",
+  "alt": "2026-11-30T20:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b091b35776ce21276ed2701",
+  "kanal": "youtube",
+  "pfad": "2941273430-0/03_fuenf-sterne-fahndung-jetzt-wi_yt.mp4",
+  "alt": "2026-12-01T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0e62be0da1630b29cab578",
+  "kanal": "tiktok",
+  "pfad": "2945328702-0/01_zarbex-scheitert-an-einer-grun.mp4",
+  "alt": "2026-12-01T16:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b09973832c212878fdaad74",
+  "kanal": "youtube",
+  "pfad": "2941273430-14400/02_zarbex-feiert-in-gta-6-den-auf_yt.mp4",
+  "alt": "2026-12-01T18:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0e62bfd9c179bf355a7606",
+  "kanal": "tiktok",
+  "pfad": "2945328702-0/02_zarbex-erschrickt-vor-einer-fr.mp4",
+  "alt": "2026-12-01T20:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0ee11bc4b03d54f50012c8",
+  "kanal": "tiktok",
+  "pfad": "2945161797-14400/01_dhalucard-im-ttt-chaos-wer-ist.mp4",
+  "alt": "2026-12-02T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b09973932c212878fdaadc2",
+  "kanal": "youtube",
+  "pfad": "2941273430-14400/03_zarbex-verzweifelt-in-gta-6-am_yt.mp4",
+  "alt": "2026-12-02T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0ee11f92546ad156a265e7",
+  "kanal": "tiktok",
+  "pfad": "2945328702-14400/01_zarbex-dreht-durch-easter-egg-.mp4",
+  "alt": "2026-12-02T16:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b09973a18c8c6749bf1ae8e",
+  "kanal": "youtube",
+  "pfad": "2940283974-28800/01_rumathra-und-der-raketenschwar_yt.mp4",
+  "alt": "2026-12-02T18:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0ee1248083b9c2f07dcc9d",
+  "kanal": "tiktok",
+  "pfad": "2945328702-14400/02_zarbex-knackt-das-bunker-raets.mp4",
+  "alt": "2026-12-02T20:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0fb0a6c64318af52706cdc",
+  "kanal": "tiktok",
+  "pfad": "2946053141-0/01_dhalucard-erzaehlt-vom-sprung-.mp4",
+  "alt": "2026-12-03T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0a6abaeada83daa6cbd21d",
+  "kanal": "youtube",
+  "pfad": "2941273430-28800/01_zarbex-nach-dem-gta-6-finale-g_yt.mp4",
+  "alt": "2026-12-03T12:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0fb0a74d8d8b8a736a052e",
+  "kanal": "tiktok",
+  "pfad": "2946225354-0/01_rewinside-sucht-das-gratis-aut.mp4",
+  "alt": "2026-12-03T16:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0a6abb70e80ae8f1d6f381",
+  "kanal": "youtube",
+  "pfad": "2941273430-28800/02_zarbex-platzt-bei-der-weihnach_yt.mp4",
+  "alt": "2026-12-03T18:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b0fb0a8f77e1a4f4ab589f0",
+  "kanal": "tiktok",
+  "pfad": "2946225354-0/02_rewinside-fuehlt-sich-in-gta-g.mp4",
+  "alt": "2026-12-03T20:00",
+  "status": "offen"
+ },
+ {
+  "id": "6b102e7827602d37d3fb9ee5",
+  "kanal": "tiktok",
+  "pfad": "2946053141-14400/01_dhalucard-und-die-entscheidung.mp4",
+  "alt": "2026-12-04T12:00",
+  "status": "offen"
+ }
+]
