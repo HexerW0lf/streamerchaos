@@ -110,3 +110,4 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 
 ## 2026-12-04
 - VOD 2941406673-14400 (rewinside, Quizshow, kein GTA): 2 Clips, TikTok geplant 06.12. 13:00/17:00. YouTube-Kanal voll (10), daher beide YouTube-Posts nur Entwurf. Zweiter Analyse-Slot nicht genutzt (TikTok-Vorrat jetzt 7). OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
+- 2026-12-05: Nachholen: 1 TikTok-Post (6b0ae7b6...) neu geplant. TikTok-Vorrat 9 geplant, YouTube 10 (voll) -> keine neuen VODs analysiert.
