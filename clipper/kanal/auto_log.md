@@ -116,3 +116,6 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## Lauf 2026-12-06
 - Keine neuen VODs analysiert (TikTok: 8 Posts geplant, Vorrat voll).
 - 2 TikTok-Posts nachgeholt (6b0e62be..., 6b0e62bf...), Buffer zeigt aber weiter Fehler "media URL not publicly accessible" bei mehreren TikTok-Posts (Zarbex-Clips) - Dateien im Branch clips prüfen.
+
+## Lauf 2026-12-06 (2)
+- TikTok 8 geplant, YouTube 10 (voll) -> keine neuen VODs. Clip-URLs im Branch clips liefern HTTP 200; Buffer-Fehler "media URL" an TikTok-Posts vermutlich veraltet. Aufgeräumt, hochgeladen.
