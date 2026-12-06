@@ -101,7 +101,8 @@
   "kanal": "tiktok",
   "pfad": "2945328702-0/01_zarbex-scheitert-an-einer-grun.mp4",
   "alt": "2026-12-01T16:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-08T21:00:00"
  },
  {
   "id": "6b09973832c212878fdaad74",
@@ -115,7 +116,8 @@
   "kanal": "tiktok",
   "pfad": "2945328702-0/02_zarbex-erschrickt-vor-einer-fr.mp4",
   "alt": "2026-12-01T20:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-09T13:00:00"
  },
  {
   "id": "6b0ee11bc4b03d54f50012c8",

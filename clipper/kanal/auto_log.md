@@ -112,3 +112,7 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VOD 2941406673-14400 (rewinside, Quizshow, kein GTA): 2 Clips, TikTok geplant 06.12. 13:00/17:00. YouTube-Kanal voll (10), daher beide YouTube-Posts nur Entwurf. Zweiter Analyse-Slot nicht genutzt (TikTok-Vorrat jetzt 7). OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
 - 2026-12-05: Nachholen: 1 TikTok-Post (6b0ae7b6...) neu geplant. TikTok-Vorrat 9 geplant, YouTube 10 (voll) -> keine neuen VODs analysiert.
 - 2026-12-05 (2. Lauf): Nachholen: 1 TikTok-Post (6b0ae7b7...) neu geplant. TikTok-Vorrat 9, YouTube 10 (voll) -> keine neuen VODs. Hinweis: mehrere geplante TikTok-Posts (Zarbex, 06.–08.12.) zeigen in Buffer weiter den Fehler 'media URL not publicly accessible'.
+
+## Lauf 2026-12-06
+- Keine neuen VODs analysiert (TikTok: 8 Posts geplant, Vorrat voll).
+- 2 TikTok-Posts nachgeholt (6b0e62be..., 6b0e62bf...), Buffer zeigt aber weiter Fehler "media URL not publicly accessible" bei mehreren TikTok-Posts (Zarbex-Clips) - Dateien im Branch clips prüfen.
