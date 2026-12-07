@@ -28,7 +28,8 @@
   "kanal": "youtube",
   "pfad": "2940399650-0/02_rewinside-testet-die-gta-6-com_yt.mp4",
   "alt": "2026-11-29T12:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-15T19:00:00"
  },
  {
   "id": "6b0a6ab823fb5b7700223f0c",
@@ -164,7 +165,8 @@
   "kanal": "tiktok",
   "pfad": "2946053141-0/01_dhalucard-erzaehlt-vom-sprung-.mp4",
   "alt": "2026-12-03T12:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-10T17:00:00"
  },
  {
   "id": "6b0a6abaeada83daa6cbd21d",
