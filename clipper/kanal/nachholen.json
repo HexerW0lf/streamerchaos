@@ -4,14 +4,16 @@
   "kanal": "youtube",
   "pfad": "2940283974-14400/02_rumathra-sucht-den-weg-in-gta-_yt.mp4",
   "alt": "2026-11-27T11:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-14T19:00:00"
  },
  {
   "id": "6b0846bf83bf365a55b8add6",
   "kanal": "youtube",
   "pfad": "2940399650-0/01_rewinside-bewertet-gta-6-clips_yt.mp4",
   "alt": "2026-11-27T17:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-15T13:00:00"
  },
  {
   "id": "6b0a6ab870e80ae8f1d6f2e5",
@@ -124,7 +126,8 @@
   "kanal": "tiktok",
   "pfad": "2945161797-14400/01_dhalucard-im-ttt-chaos-wer-ist.mp4",
   "alt": "2026-12-02T12:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-09T17:00:00"
  },
  {
   "id": "6b09973932c212878fdaadc2",
@@ -138,7 +141,8 @@
   "kanal": "tiktok",
   "pfad": "2945328702-14400/01_zarbex-dreht-durch-easter-egg-.mp4",
   "alt": "2026-12-02T16:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-09T21:00:00"
  },
  {
   "id": "6b09973a18c8c6749bf1ae8e",
@@ -152,7 +156,8 @@
   "kanal": "tiktok",
   "pfad": "2945328702-14400/02_zarbex-knackt-das-bunker-raets.mp4",
   "alt": "2026-12-02T20:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-10T13:00:00"
  },
  {
   "id": "6b0fb0a6c64318af52706cdc",
