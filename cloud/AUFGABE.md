@@ -17,6 +17,13 @@ Alle Befehle im Ordner `clipper/` ausführen, mit `python3`. Lange Befehle im Hi
   sind dann aktiv, aber nur mit GTA-Streams und nur Clips mit Bewertung ≥ 8 (filtert `auto render` selbst).
   Hauptfokus bleibt Deutsch.
 - Nur Streamer aus `clipper/watchlist.toml` mit `aktiv = true` (vom Kanalbetreiber freigegeben).
+- **Regeln der Streamer (Nutzer-Wunsch 07.12.2026):** Vor jeder Analyse `python3 clipper.py auto regel <streamer>`.
+  Steht dort `"eigener_eintrag": false`, zuerst kurz recherchieren (WebSearch, z. B. „<Name> Clips hochladen Regeln“,
+  „<Name> content guidelines“, leakshield.io, Twitch-Panels/About des Streamers) und das Ergebnis als Abschnitt
+  `[<streamer>]` in `clipper/streamer_regeln.toml` eintragen (erlaubt, wartezeit_h, hinweis, quelle, geprueft = heute).
+  Nichts gefunden: Standard übernehmen (12 h Wartezeit) und `quelle = "keine öffentlichen Regeln gefunden"`.
+  Verbietet ein Streamer Clips: `erlaubt = false`, nicht clippen, im Log notieren. Pro Lauf außerdem höchstens einen
+  Eintrag neu prüfen, dessen `geprueft` älter als 90 Tage ist. Die Wartezeit rechnet `auto render` selbst in `zeit` ein.
 - Titel ehrlich: Spiel richtig benennen (kein „GTA 6“ bei anderem Spiel).
 - Keine Mails senden. Metricool nicht mehr benutzen. Von Buffer nur `get_account`, `list_channels`, `list_posts`,
   `create_post`, `edit_post` (nur für Nachholen) und `get_post` benutzen (nie `delete_post`, nie `mode: "shareNow"`).

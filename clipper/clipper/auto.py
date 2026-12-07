@@ -66,6 +66,14 @@ def gta_woche(tag: dt.date | None = None) -> bool:
     return dt.date.fromisoformat(c["gta_woche_start"]) <= tag <= dt.date.fromisoformat(c["gta_woche_ende"])
 
 
+def regel(streamer: str) -> dict:
+    """Clip-Regeln eines Streamers aus streamer_regeln.toml ([standard] als Rückfall)."""
+    f = PROJEKT / "streamer_regeln.toml"
+    alle = tomllib.loads(f.read_text(encoding="utf-8-sig")) if f.is_file() else {}
+    basis = {"erlaubt": True, "wartezeit_h": 12, "hinweis": ""} | alle.get("standard", {})
+    return basis | alle.get((streamer or "").lower(), {}) | {"eigener_eintrag": (streamer or "").lower() in alle}
+
+
 def ist_gta(titel: str) -> bool:
     t = (titel or "").lower()
     return "gta" in t or "grand theft auto" in t
@@ -131,6 +139,8 @@ def neue_vods(max_pro_kanal: int = 1, max_alter_tage: int = 3) -> list[dict]:
             vid = str(e.get("id", "")).lstrip("v")
             if not vid or vid in status["erledigt"] or vid in offen_vods:
                 continue
+            if not regel(name).get("erlaubt", True):  # Streamer verbietet Clips
+                break
             titel = e.get("title", "") or ""
             gta = ist_gta(titel)
             if k.get("nur_gta") and not gta:
@@ -158,7 +168,7 @@ def neue_vods(max_pro_kanal: int = 1, max_alter_tage: int = 3) -> list[dict]:
                          "min_bewertung": int(k.get("min_bewertung", 0)),
                          "sprache": k.get("sprache", "de"),
                          "start": bis or k.get("start"), "ende": ende,
-                         "teil": teil, "gta": gta})
+                         "teil": teil, "gta": gta, "zeitstempel": ts})
             gefunden += 1
             if gefunden >= max_pro_kanal:
                 break
@@ -183,6 +193,9 @@ def analysiere(vod: dict) -> Path:
             lambda k: transkript.transkribiere(audio, k.start, k.ende, start, profil.sprache, ordner / "transkript"),
             kand))
     prompt = baue_prompt(kand, woerter, profil, vod["max_clips"], info.kanal, info.titel)
+    r = regel(vod["kanal"])
+    if r.get("hinweis"):
+        prompt += (f"\n\nREGELN DES STREAMERS (unbedingt beachten, sonst Clip weglassen): {r['hinweis']}\n")
     (ordner / "auswahl_prompt.md").write_text(prompt, encoding="utf-8")
     (ordner / "meta.json").write_text(json.dumps(vod | {"kanal_name": info.kanal, "url": info.url,
                                                         "dauer": info.dauer}, ensure_ascii=False, indent=1),
@@ -194,12 +207,15 @@ def analysiere(vod: dict) -> Path:
     return ordner / "auswahl_prompt.md"
 
 
-def _post_zeiten(anzahl: int, belegt: set[str], slots: tuple[str, ...]) -> list[str]:
+def _post_zeiten(anzahl: int, belegt: set[str], slots: tuple[str, ...],
+                 frueh: dt.datetime | None = None) -> list[str]:
     """Nächste freie feste Slots. Nicht vor jetzt + MIN_VORLAUF und nicht während einer Pause
     (`pause_bis` in cloud.toml, einschließlich dieses Tages)."""
     c = _cloud()
     slots = tuple(slots)
     start = jetzt() + MIN_VORLAUF
+    if frueh:  # Wartezeit des Streamers (z. B. 12 h nach dem Moment)
+        start = max(start, frueh)
     if c.get("pause_bis"):
         nach_pause = dt.datetime.combine(dt.date.fromisoformat(c["pause_bis"]) + dt.timedelta(days=1), dt.time())
         start = max(start, nach_pause)
@@ -291,10 +307,19 @@ def rendere(vid: str) -> Path:
     ziel.mkdir(parents=True, exist_ok=True)
     c_cfg = _cloud()
     geplant = [c for c in clips if c.bewertung >= AUTO_POST_AB]
+    # Streamer-Regel: frühestens wartezeit_h nach dem spätesten Clip-Moment posten
+    wartezeit = dt.timedelta(hours=float(regel(meta.get("kanal", "")).get("wartezeit_h", 12)))
+    ts = meta.get("zeitstempel")
+    if ts and geplant:
+        moment = dt.datetime.fromtimestamp(float(ts) + max(c.ende for c in geplant), TZ).replace(tzinfo=None) \
+            if TZ else dt.datetime.fromtimestamp(float(ts) + max(c.ende for c in geplant))
+        frueh = moment + wartezeit
+    else:
+        frueh = jetzt() + wartezeit  # Zeitpunkt unbekannt: vorsichtig ab jetzt rechnen
     zeiten_tt = iter(_post_zeiten(len(geplant), _belegt("zeit"),
-                                  c_cfg.get("post_uhrzeiten_tiktok", POST_UHRZEITEN_TIKTOK)))
+                                  c_cfg.get("post_uhrzeiten_tiktok", POST_UHRZEITEN_TIKTOK), frueh))
     zeiten_yt = iter(_post_zeiten(len(geplant), _belegt("zeit_youtube"),
-                                  c_cfg.get("post_uhrzeiten_youtube", POST_UHRZEITEN_YOUTUBE)))
+                                  c_cfg.get("post_uhrzeiten_youtube", POST_UHRZEITEN_YOUTUBE), frueh))
     entwurf_zeit = jetzt().replace(second=0, microsecond=0).isoformat(timespec="seconds")
     posts = []
     for nr, c in enumerate(clips, 1):
@@ -441,6 +466,9 @@ def main(argv: list[str]) -> int:
         print(json.dumps(lade_status(), ensure_ascii=False, indent=1))
     elif befehl == "aufraeumen":
         print(f"{aufraeumen()} alte Ordner gelöscht")
+    elif befehl == "regel":
+        # auto regel <streamer>  -> geltende Clip-Regeln (eigener_eintrag=false: noch recherchieren!)
+        print(json.dumps(regel(rest[0]), ensure_ascii=False, indent=1))
     elif befehl == "nachholen":
         # auto nachholen <frei_tiktok> <frei_youtube>  -> Liste {id, kanal, dueAt}; danach Buffer edit_post
         print(json.dumps(nachholen(int(rest[0]), int(rest[1])), ensure_ascii=False, indent=1))

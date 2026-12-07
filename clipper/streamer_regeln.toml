@@ -1,0 +1,42 @@
+# Clip-Regeln der Streamer (vor jedem Upload beachtet).
+# Felder:
+#   erlaubt     = false  -> Streamer wird nicht geclippt
+#   wartezeit_h = Stunden, die zwischen dem Moment im Stream und dem Post mindestens liegen müssen
+#   hinweis     = Regeln, die die Auswahl/Titel beachten müssen (wird in den Auswahl-Prompt geschrieben)
+#   quelle, geprueft = woher die Regel stammt, wann zuletzt geprüft
+# Streamer ohne eigenen Eintrag bekommen [standard]. Neue Streamer: erst recherchieren, dann eintragen.
+
+[standard]
+erlaubt = true
+wartezeit_h = 12   # vorsichtiger Standard (so verlangt es z. B. Papaplatte); kein Sofort-Upload
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-07"
+
+[papaplatte]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Papaplatte-Regeln: frühestens 12 h nach dem Moment posten. Nicht werblich, nicht aus dem Zusammenhang reißen, kein Schaden für Kevin/Papaplatte. Bevorzugt Momente, die er nicht selbst auf seinen Clip-Kanälen (Papaplatte Clips) verwendet. Keine Edeltalk-Ausschnitte. Keine Musik/Songs aus dem Stream."
+quelle = "https://leakshield.io/post/papaplatte-content-guidelines (Stand Juli 2025, leakshield/newbase)"
+geprueft = "2026-12-07"
+
+[montanablack88]
+erlaubt = false
+wartezeit_h = 12
+hinweis = "Gesperrt: Copyright-Anspruch von ContentView (18.11.2026), Kanalbetreiber hat ihn deaktiviert."
+quelle = "eigene Erfahrung 18.11.2026"
+geprueft = "2026-12-07"
+
+[gronkh]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Gronkh: nur deutlich bearbeitete Clips (Untertitel, Hook, Schnitt), keine langen ungeschnittenen Passagen. Bei Beschwerde sofort löschen."
+quelle = "Fan-Quelle nexaros.wordpress.com (2025), keine offiziellen Regeln"
+geprueft = "2026-12-07"
+
+[eliasn97]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "EliasN97 hat einen offiziellen Clip-Kanal (ClipsbyEligella): bevorzugt Momente, die dort noch nicht laufen."
+quelle = "keine öffentlichen Regeln gefunden; offizieller Clip-Kanal existiert"
+geprueft = "2026-12-07"
