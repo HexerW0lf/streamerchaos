@@ -127,3 +127,7 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## 2026-12-07
 - Nachgeholt: 2 Posts (TikTok 6b0fb0a6c64318af52706cdc, YouTube 6b0846c0ee9d307b372db051). Keine neuen VODs (TikTok 9 geplant, Vorrat voll).
 - Warnung: Viele geplante Buffer-Posts zeigen Fehler "media URL not accessible" (Clips ggf. aus Branch clips gelöscht).
+
+## Automatik-Lauf 2026-12-08
+- Nachgeholt: 2 TikTok (10.12. 21:00, 11.12. 13:00), 1 YouTube (16.12. 13:00). Buffer zeigt bei diesen Posts noch den alten Fehler 'media URL' an, Status ist scheduled.
+- TikTok-Vorrat 8 geplant: keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.

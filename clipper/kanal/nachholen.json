@@ -44,7 +44,8 @@
   "kanal": "youtube",
   "pfad": "2940687971-0/01_mckytv-staunt-ueber-154-000-in_yt.mp4",
   "alt": "2026-11-29T18:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-16T13:00:00"
  },
  {
   "id": "6b0a6ab9eada83daa6cbd1ef",
@@ -180,7 +181,8 @@
   "kanal": "tiktok",
   "pfad": "2946225354-0/01_rewinside-sucht-das-gratis-aut.mp4",
   "alt": "2026-12-03T16:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-10T21:00:00"
  },
  {
   "id": "6b0a6abb70e80ae8f1d6f381",
@@ -194,7 +196,8 @@
   "kanal": "tiktok",
   "pfad": "2946225354-0/02_rewinside-fuehlt-sich-in-gta-g.mp4",
   "alt": "2026-12-03T20:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-11T13:00:00"
  },
  {
   "id": "6b102e7827602d37d3fb9ee5",
