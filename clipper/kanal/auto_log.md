@@ -135,3 +135,7 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## Automatik-Lauf 2026-12-08 (2)
 - Nachgeholt: 1 TikTok (6b102e78..., 11.12. 17:00), 1 YouTube (6b091b33..., 16.12. 19:00). 1 YouTube (6b091b34...) wegen Kanal-Limit 10/10 zurück auf offen.
 - TikTok 9 geplant: keine neuen VODs. Buffer zeigt bei vielen Posts weiter den alten Fehler 'media URL', Status ist scheduled.
+
+## Automatik-Lauf 2026-12-09
+- Nichts nachzuholen. TikTok 8 geplant (Vorrat) und YouTube 10/10: keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Hinweis: Mehrere Buffer-Posts zeigen weiter den Fehler "media URL" (6b091b33, 6b0846c1, 6b0846c0, 6b0846bf, alle TikTok), obwohl die Clip-URLs HTTP 200 liefern; YouTube 6b0846bf1 "daily limit".
