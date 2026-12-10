@@ -40,3 +40,17 @@ wartezeit_h = 12
 hinweis = "EliasN97 hat einen offiziellen Clip-Kanal (ClipsbyEligella): bevorzugt Momente, die dort noch nicht laufen."
 quelle = "keine öffentlichen Regeln gefunden; offizieller Clip-Kanal existiert"
 geprueft = "2026-12-07"
+
+[mahluna]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-10"
+
+[mckytv]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-10"
