@@ -84,7 +84,8 @@
   "kanal": "youtube",
   "pfad": "2941273430-0/02_aus-versehen-in-die-luft-gespr_yt.mp4",
   "alt": "2026-11-30T18:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-19T19:00:00"
  },
  {
   "id": "6b0ae7b7b793a21e71ef431b",
@@ -99,7 +100,8 @@
   "kanal": "youtube",
   "pfad": "2941273430-0/03_fuenf-sterne-fahndung-jetzt-wi_yt.mp4",
   "alt": "2026-12-01T12:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-20T13:00:00"
  },
  {
   "id": "6b0e62be0da1630b29cab578",

@@ -144,3 +144,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - 2 VODs analysiert (Mahluna 3 Clips, MckyTV 2 Clips, alle Bewertung 6-7). TikTok: 5 geplant (11.-13.12.). YouTube Kanal voll (10/10): 5 Clips nur als Entwurf (Buffer-IDs 6b1a4073..., 6b1a4074..., 6b1a4075..., 6b1a4076..., 6b1a4077...).
 - Regeln mahluna/mckytv neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
 - WARNUNG: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper als Fallback. Alte Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-11
+- Nachgeholt: 2 YouTube (6b091b34..., 19.12. 19:00; 6b091b35..., 20.12. 13:00). YouTube jetzt 10/10.
+- TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte Posts mit Fehler 'media URL' bestehen weiter (Status scheduled).
