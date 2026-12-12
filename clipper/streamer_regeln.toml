@@ -54,3 +54,17 @@ wartezeit_h = 12
 hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
 quelle = "keine öffentlichen Regeln gefunden"
 geprueft = "2026-12-10"
+
+[noway4u_sir]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-12"
+
+[tolkin]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-12"
