@@ -156,3 +156,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Bewertung <6: je 1 Clip nur Entwurf (TikTok + YouTube).
 - Nachholen: YouTube hat keinen freien Platz, nichts nachgeholt. Offene YouTube-Einträge in nachholen.json bleiben.
 - Hinweis: Analyse-Transkripte wegen abgelaufenem OpenAI-Key mit lokalem Whisper.
+
+## Automatik-Lauf 2026-12-12 (zweiter Lauf)
+- Analysiert: HandOfBlood (2955732513, 3 Clips Bewertung 6), Shlorox (2953788959, 2 Clips Bewertung 6-7). Regel handofblood neu eingetragen (keine öffentlichen Regeln, 12 h).
+- TikTok geplant: 5 (14.12. 13/17/21 Uhr, 15.12. 13/17 Uhr) = 10/10. YouTube Kanal voll: 5 Clips nur als Entwurf (6b1d6393..., 6b1d6394..., 6b1d6395..., 6b1d6396..., 6b1d6397...).
+- Weiterhin: OpenAI-Key abgelaufen (lokales Whisper); alte YouTube-Posts mit Fehler 'media URL' bestehen weiter.
