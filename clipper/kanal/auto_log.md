@@ -149,3 +149,10 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Nachgeholt: 2 YouTube (6b091b34..., 19.12. 19:00; 6b091b35..., 20.12. 13:00). YouTube jetzt 10/10.
 - TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
 - Alte Posts mit Fehler 'media URL' bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-12
+- Analysiert: NoWay4u_Sir (2955672781), Tolkin (2955608827); Regeln für beide neu eingetragen (keine öffentlichen Regeln, 12 h).
+- TikTok geplant: je 1 Clip (13.12. 17:00 und 21:00). YouTube-Posts dieser Clips nur als Entwurf: Kanal voll (10/10 geplant, 7 davon mit Fehler "Media URL nicht öffentlich/Tageslimit").
+- Bewertung <6: je 1 Clip nur Entwurf (TikTok + YouTube).
+- Nachholen: YouTube hat keinen freien Platz, nichts nachgeholt. Offene YouTube-Einträge in nachholen.json bleiben.
+- Hinweis: Analyse-Transkripte wegen abgelaufenem OpenAI-Key mit lokalem Whisper.
