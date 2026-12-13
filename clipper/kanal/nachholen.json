@@ -116,7 +116,8 @@
   "kanal": "youtube",
   "pfad": "2941273430-14400/02_zarbex-feiert-in-gta-6-den-auf_yt.mp4",
   "alt": "2026-12-01T18:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-24T13:00:00"
  },
  {
   "id": "6b0e62bfd9c179bf355a7606",
@@ -139,7 +140,8 @@
   "kanal": "youtube",
   "pfad": "2941273430-14400/03_zarbex-verzweifelt-in-gta-6-am_yt.mp4",
   "alt": "2026-12-02T12:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-24T19:00:00"
  },
  {
   "id": "6b0ee11f92546ad156a265e7",

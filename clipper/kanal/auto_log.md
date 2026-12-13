@@ -161,3 +161,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Analysiert: HandOfBlood (2955732513, 3 Clips Bewertung 6), Shlorox (2953788959, 2 Clips Bewertung 6-7). Regel handofblood neu eingetragen (keine öffentlichen Regeln, 12 h).
 - TikTok geplant: 5 (14.12. 13/17/21 Uhr, 15.12. 13/17 Uhr) = 10/10. YouTube Kanal voll: 5 Clips nur als Entwurf (6b1d6393..., 6b1d6394..., 6b1d6395..., 6b1d6396..., 6b1d6397...).
 - Weiterhin: OpenAI-Key abgelaufen (lokales Whisper); alte YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-13
+- Nachgeholt: 2 YouTube (6b099738..., 24.12. 13:00; 6b099739..., 24.12. 19:00). Buffer meldete 8 geplante YouTube-Posts, 8 TikTok.
+- TikTok 8 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
