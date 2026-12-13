@@ -156,7 +156,8 @@
   "kanal": "youtube",
   "pfad": "2940283974-28800/01_rumathra-und-der-raketenschwar_yt.mp4",
   "alt": "2026-12-02T18:00",
-  "status": "offen"
+  "status": "geplant",
+  "zeit": "2026-12-25T13:00:00"
  },
  {
   "id": "6b0ee1248083b9c2f07dcc9d",

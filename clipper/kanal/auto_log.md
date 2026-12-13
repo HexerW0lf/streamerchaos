@@ -166,3 +166,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Nachgeholt: 2 YouTube (6b099738..., 24.12. 13:00; 6b099739..., 24.12. 19:00). Buffer meldete 8 geplante YouTube-Posts, 8 TikTok.
 - TikTok 8 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
 - Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-13 (zweiter Lauf)
+- Nachgeholt: 1 YouTube (6b09973a..., 25.12. 13:00). Buffer: YouTube 9→10 geplant, TikTok 7 geplant.
+- TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
