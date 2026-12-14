@@ -177,3 +177,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Analysiert: Shlorox (2957537951, Just Chatting, kein GTA): 1 Clip Bewertung 6 → TikTok geplant 15.12. 21:00, YouTube nur Entwurf (Kanal voll); 1 Clip Bewertung 5 → Entwurf.
 - MckyTV (2957367619, Path of Exile): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter.
+
+## Automatik-Lauf 2026-12-14 (zweiter Lauf)
+- Nachholen: YouTube-Platz 0 (Buffer 10/10), 1 Eintrag zurückgestellt. TikTok 5 geplant → neue VODs analysiert.
+- Shlorox (2957537951-14400): 2 Clips Bewertung 6 → TikTok geplant 16.12. 13:00 / 17:00; YouTube nur Entwurf (Kanal voll). Krokodil-Clip ist nicht GTA (Titel ehrlich).
+- HandOfBlood (2956436415-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
