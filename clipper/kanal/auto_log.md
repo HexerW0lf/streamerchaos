@@ -171,3 +171,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Nachgeholt: 1 YouTube (6b09973a..., 25.12. 13:00). Buffer: YouTube 9→10 geplant, TikTok 7 geplant.
 - TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
 - Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-14
+- Nachholen: YouTube-Platz 0 (Buffer meldet 10/10), 1 Eintrag zurückgestellt. TikTok 5 geplant → neue VODs analysiert.
+- Analysiert: Shlorox (2957537951, Just Chatting, kein GTA): 1 Clip Bewertung 6 → TikTok geplant 15.12. 21:00, YouTube nur Entwurf (Kanal voll); 1 Clip Bewertung 5 → Entwurf.
+- MckyTV (2957367619, Path of Exile): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter.
