@@ -190,3 +190,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - zarbex (2958565853-0, ARK-Villa): 1 Clip Bewertung 6 → TikTok geplant 16.12. 21:00, YouTube nur Entwurf (Kanal voll).
 - HandOfBlood (2958575015-0): 1 Clip Bewertung 6 (ARK) → TikTok geplant 17.12. 13:00, YouTube Entwurf; 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-15 (zweiter Lauf)
+- Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
+- Aufgeräumt (1 alter Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
