@@ -183,3 +183,10 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Shlorox (2957537951-14400): 2 Clips Bewertung 6 → TikTok geplant 16.12. 13:00 / 17:00; YouTube nur Entwurf (Kanal voll). Krokodil-Clip ist nicht GTA (Titel ehrlich).
 - HandOfBlood (2956436415-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
 - Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-15
+- Nachholen: YouTube-Platz 0 (Buffer 10/10), 2 Einträge bleiben offen. TikTok 4 geplant → neue VODs analysiert.
+- Regel zarbex neu recherchiert (keine öffentlichen Regeln, Standard 12 h).
+- zarbex (2958565853-0, ARK-Villa): 1 Clip Bewertung 6 → TikTok geplant 16.12. 21:00, YouTube nur Entwurf (Kanal voll).
+- HandOfBlood (2958575015-0): 1 Clip Bewertung 6 (ARK) → TikTok geplant 17.12. 13:00, YouTube Entwurf; 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
