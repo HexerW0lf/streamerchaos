@@ -195,3 +195,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
 - Aufgeräumt (1 alter Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-16
+- Nachholen: YouTube 1 Eintrag (28.12. 13:00) nachgeholt, 1 zurückgestellt (YouTube-Tageslimit). TikTok 4 geplant → 2 neue VODs analysiert.
+- HandOfBlood (2959389610-0, ARK): 2 Clips Bewertung 6 → TikTok geplant 17.12. 17:00 / 21:00; YouTube 1 geplant (29.12. 13:00), 1 Entwurf (Kanal/Tageslimit); 1 Clip Bewertung 5 → Entwurf.
+- Tolkin (2959346619-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
