@@ -213,3 +213,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
 - Aufgeräumt (0 Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-17 (zweiter Lauf)
+- Buffer: TikTok 5 geplant, YouTube 7 → 1 YouTube-Eintrag nachgeholt (31.12. 13:00). 2 neue VODs analysiert.
+- trymacs (2958565438-14400): 1 Clip Bewertung 6 → TikTok geplant 19.12. 13:00; YouTube Entwurf (Tageslimit 31.12.). 1 Clip Bewertung 5 → Entwurf.
+- Papaplatte (2960334395-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
