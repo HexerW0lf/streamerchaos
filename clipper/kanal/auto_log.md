@@ -208,3 +208,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - trymacs (2958565438-0, ARK-Lan): 2 Clips Bewertung 6 → TikTok geplant 18.12. 13:00 / 17:00; 1 Clip Bewertung 5 → Entwurf. YouTube je Entwurf (Kanal voll).
 - Papaplatte (2959391514-0): 1 Clip Bewertung 6 → TikTok geplant 18.12. 21:00; 1 Clip Bewertung 5 → Entwurf. YouTube je Entwurf (Kanal voll).
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-17
+- Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
+- Aufgeräumt (0 Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
