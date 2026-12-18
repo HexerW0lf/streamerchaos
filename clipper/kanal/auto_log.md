@@ -219,3 +219,10 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - trymacs (2958565438-14400): 1 Clip Bewertung 6 → TikTok geplant 19.12. 13:00; YouTube Entwurf (Tageslimit 31.12.). 1 Clip Bewertung 5 → Entwurf.
 - Papaplatte (2960334395-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-18
+- Buffer: TikTok 4 geplant (Vorrat < 6), YouTube 8 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- Regel rumathra neu recherchiert (keine öffentlichen Regeln, Standard 12 h).
+- trymacs (2960280542-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Rumathra (2961143351-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
