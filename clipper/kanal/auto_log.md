@@ -226,3 +226,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - trymacs (2960280542-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
 - Rumathra (2961143351-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-18 (zweiter Lauf)
+- Buffer: TikTok 3 geplant (Vorrat < 6), YouTube 8 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- trymacs (2960280542-14400): 1 Clip Bewertung 6 → TikTok geplant 19.12. 17:00, YouTube geplant 01.01.2027 13:00. 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Rumathra (2961143351-14400): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
