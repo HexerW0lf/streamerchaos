@@ -238,3 +238,10 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - trymacs (2960280542-28800): 1 Clip Bewertung 5, 1 Clip Bewertung 4 → Entwurf (TikTok + YouTube). Wenig Material.
 - Rumathra (2961143351-28800): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-19 (zweiter Lauf)
+- Buffer: TikTok 1 geplant (Vorrat < 6), YouTube 9 geplant, nichts nachzuholen. 2 neue VODs analysiert (andere Streamer als zuletzt).
+- Regel rewinside neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
+- HandOfBlood (2961211622-0): 2 Clips Bewertung 6 → TikTok geplant 20.12. 13:00 und 17:00; 1 Clip Bewertung 5 → Entwurf. YouTube: Tageslimit/Kanal voll, alle 3 als Entwurf.
+- Rewinside (2961215937-0): 1 Clip Bewertung 6 → TikTok geplant 20.12. 21:00; 1 Clip Bewertung 5 → Entwurf. YouTube beide als Entwurf (Buffer-Limit 1 pro Tag/Kanal voll).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
