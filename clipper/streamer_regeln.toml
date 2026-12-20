@@ -103,3 +103,10 @@ wartezeit_h = 12
 hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
 quelle = "keine öffentlichen Regeln gefunden"
 geprueft = "2026-12-19"
+
+[bastighg]
+erlaubt = true
+wartezeit_h = 12
+hinweis = "Nichts aus dem Zusammenhang reißen, nichts Rufschädigendes, keine Werbung, keine Musik-Abschnitte."
+quelle = "keine öffentlichen Regeln gefunden"
+geprueft = "2026-12-20"

@@ -251,3 +251,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - MckyTV (2962859576-0): Podcast/Gespräch, keine Clips mit Bewertung ≥ 5 → nichts erstellt.
 - Rumathra (2961143351-43200): Gespräch/Stream-Ende, keine brauchbaren Clips → nichts erstellt.
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-20 (zweiter Lauf)
+- Buffer: TikTok 2 geplant (Vorrat < 6), YouTube 7 geplant, nichts nachzuholen. 1 neues VOD analysiert.
+- Regel bastighg neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
+- BastiGHG (2963071696-0): 2 Clips Bewertung 6 → TikTok geplant 21.12. 13:00 und 17:00; YouTube Clip 1 geplant 03.01.2027 13:00, Clip 2 als Entwurf (Buffer-Tageslimit 1 pro Tag).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
