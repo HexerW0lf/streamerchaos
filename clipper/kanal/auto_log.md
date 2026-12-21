@@ -257,3 +257,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Regel bastighg neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
 - BastiGHG (2963071696-0): 2 Clips Bewertung 6 → TikTok geplant 21.12. 13:00 und 17:00; YouTube Clip 1 geplant 03.01.2027 13:00, Clip 2 als Entwurf (Buffer-Tageslimit 1 pro Tag).
 - Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Lauf 2026-12-21
+- VOD 2961211622-14400 (HandOfBlood): 3 Clips (7/6/6). TikTok 3 geplant (21.12. 21:00, 22.12. 13:00, 17:00); YouTube 1 geplant (04.01. 13:00), 2 Entwurf (Tageslimit YouTube erreicht bzw. Kanal voll).
+- VOD 2960355575-0 (Rumathra): Analyse nach Zeitlimit abgebrochen, nicht fertig, nächster Lauf.
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer mit Fehler "media URL not publicly accessible" – Clips fehlen evtl. im Branch clips.
+- Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper wird genutzt (langsam).
