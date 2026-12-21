@@ -263,3 +263,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VOD 2960355575-0 (Rumathra): Analyse nach Zeitlimit abgebrochen, nicht fertig, nächster Lauf.
 - Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer mit Fehler "media URL not publicly accessible" – Clips fehlen evtl. im Branch clips.
 - Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper wird genutzt (langsam).
+
+## Lauf 2026-12-21
+- Analysiert: HandOfBlood (2961211622-28800), Rumathra (2960355575-0). 5 Clips (alle Bewertung 6).
+- TikTok: 5 geplant (22.–24.12.). YouTube: nur 1 geplant (05.01.2027, Kanal fast voll: 9/10), 4 als Entwurf angelegt.
+- Hinweis: Whisper-API-Key (OpenAI) abgelaufen (401), lokales Whisper genutzt.
+- Hinweis: 4 YouTube-Posts in Buffer (Zarbex/Rumathra, 11/2026) mit Fehler 'media URL not public' in Status scheduled.
