@@ -274,3 +274,7 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Buffer: TikTok 7 geplant (Vorrat ≥ 6) → keine neuen VODs analysiert. YouTube 9 geplant. Nichts nachzuholen.
 - Aufgeräumt (2 alte Ordner gelöscht), Clips-Branch aktualisiert (105 Clips).
 - Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer weiterhin mit Fehler "media URL not publicly accessible".
+
+## Lauf 2026-12-22 (2)
+- Buffer: TikTok 6 geplant (Vorrat ≥ 6) → keine neuen VODs analysiert. YouTube 11 geplant (4 davon mit Fehler 'media URL not publicly accessible'). Nichts nachzuholen.
+- Aufgeräumt, Clips-Branch aktualisiert.
