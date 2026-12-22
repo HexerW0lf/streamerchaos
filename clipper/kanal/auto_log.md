@@ -269,3 +269,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - TikTok: 5 geplant (22.–24.12.). YouTube: nur 1 geplant (05.01.2027, Kanal fast voll: 9/10), 4 als Entwurf angelegt.
 - Hinweis: Whisper-API-Key (OpenAI) abgelaufen (401), lokales Whisper genutzt.
 - Hinweis: 4 YouTube-Posts in Buffer (Zarbex/Rumathra, 11/2026) mit Fehler 'media URL not public' in Status scheduled.
+
+## Lauf 2026-12-22
+- Buffer: TikTok 7 geplant (Vorrat ≥ 6) → keine neuen VODs analysiert. YouTube 9 geplant. Nichts nachzuholen.
+- Aufgeräumt (2 alte Ordner gelöscht), Clips-Branch aktualisiert (105 Clips).
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer weiterhin mit Fehler "media URL not publicly accessible".
