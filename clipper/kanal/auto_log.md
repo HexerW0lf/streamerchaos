@@ -284,3 +284,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - 3 Clips: 2 TikTok geplant (24.12. 17:00/21:00, Bewertung 6), 1 TikTok-Entwurf (Bewertung 5). YouTube: Kanal voll (10/10), alle 3 als Entwurf.
 - Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer weiterhin mit Fehler "media URL not publicly accessible" (blockieren Plätze).
 - Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
+
+## Lauf 2026-12-23 (2)
+- TikTok-Vorrat 5 (<6) → 2 VODs analysiert: MckyTV (2965794584-14400), Rumathra (2960355575-28800).
+- 3 Clips: 1 TikTok geplant (25.12. 13:00, Bewertung 6), 2 TikTok-Entwürfe (Bewertung 5). YouTube: Kanal voll (11 inkl. 4 Fehler-Posts), alle 3 als Entwurf.
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) weiterhin mit Fehler "media URL not publicly accessible".
+- Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
