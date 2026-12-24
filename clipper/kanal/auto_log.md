@@ -290,3 +290,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - 3 Clips: 1 TikTok geplant (25.12. 13:00, Bewertung 6), 2 TikTok-Entwürfe (Bewertung 5). YouTube: Kanal voll (11 inkl. 4 Fehler-Posts), alle 3 als Entwurf.
 - Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) weiterhin mit Fehler "media URL not publicly accessible".
 - Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
+
+## Automatik-Lauf 2026-12-24
+- 2 VODs analysiert (mckytv 2966661886, tolkin 2966679106): keine Momente mit Bewertung >= 6 (Sub-Dank, Werbung, Gelaber), keine Clips erzeugt, beide als erledigt markiert.
+- Buffer: TikTok 3 geplant, YouTube 10 geplant (voll). Nachholen: nichts offen.
+- Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wird genutzt (langsam, ca. 10 min/VOD).
+- 6 YouTube-Posts (zarbex/rumathra 2941273430, 2940283974) in Buffer mit Fehler "media URL not publicly accessible", Faelligkeit ab 24.12. 12:00.
