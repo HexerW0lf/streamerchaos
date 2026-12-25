@@ -127,3 +127,185 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## 2026-12-07
 - Nachgeholt: 2 Posts (TikTok 6b0fb0a6c64318af52706cdc, YouTube 6b0846c0ee9d307b372db051). Keine neuen VODs (TikTok 9 geplant, Vorrat voll).
 - Warnung: Viele geplante Buffer-Posts zeigen Fehler "media URL not accessible" (Clips ggf. aus Branch clips gelöscht).
+
+## Automatik-Lauf 2026-12-08
+- Nachgeholt: 2 TikTok (10.12. 21:00, 11.12. 13:00), 1 YouTube (16.12. 13:00). Buffer zeigt bei diesen Posts noch den alten Fehler 'media URL' an, Status ist scheduled.
+- TikTok-Vorrat 8 geplant: keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+
+## Automatik-Lauf 2026-12-08 (2)
+- Nachgeholt: 1 TikTok (6b102e78..., 11.12. 17:00), 1 YouTube (6b091b33..., 16.12. 19:00). 1 YouTube (6b091b34...) wegen Kanal-Limit 10/10 zurück auf offen.
+- TikTok 9 geplant: keine neuen VODs. Buffer zeigt bei vielen Posts weiter den alten Fehler 'media URL', Status ist scheduled.
+
+## Automatik-Lauf 2026-12-09
+- Nichts nachzuholen. TikTok 8 geplant (Vorrat) und YouTube 10/10: keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Hinweis: Mehrere Buffer-Posts zeigen weiter den Fehler "media URL" (6b091b33, 6b0846c1, 6b0846c0, 6b0846bf, alle TikTok), obwohl die Clip-URLs HTTP 200 liefern; YouTube 6b0846bf1 "daily limit".
+
+## Automatik-Lauf 2026-12-10
+- 2 VODs analysiert (Mahluna 3 Clips, MckyTV 2 Clips, alle Bewertung 6-7). TikTok: 5 geplant (11.-13.12.). YouTube Kanal voll (10/10): 5 Clips nur als Entwurf (Buffer-IDs 6b1a4073..., 6b1a4074..., 6b1a4075..., 6b1a4076..., 6b1a4077...).
+- Regeln mahluna/mckytv neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
+- WARNUNG: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper als Fallback. Alte Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-11
+- Nachgeholt: 2 YouTube (6b091b34..., 19.12. 19:00; 6b091b35..., 20.12. 13:00). YouTube jetzt 10/10.
+- TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte Posts mit Fehler 'media URL' bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-12
+- Analysiert: NoWay4u_Sir (2955672781), Tolkin (2955608827); Regeln für beide neu eingetragen (keine öffentlichen Regeln, 12 h).
+- TikTok geplant: je 1 Clip (13.12. 17:00 und 21:00). YouTube-Posts dieser Clips nur als Entwurf: Kanal voll (10/10 geplant, 7 davon mit Fehler "Media URL nicht öffentlich/Tageslimit").
+- Bewertung <6: je 1 Clip nur Entwurf (TikTok + YouTube).
+- Nachholen: YouTube hat keinen freien Platz, nichts nachgeholt. Offene YouTube-Einträge in nachholen.json bleiben.
+- Hinweis: Analyse-Transkripte wegen abgelaufenem OpenAI-Key mit lokalem Whisper.
+
+## Automatik-Lauf 2026-12-12 (zweiter Lauf)
+- Analysiert: HandOfBlood (2955732513, 3 Clips Bewertung 6), Shlorox (2953788959, 2 Clips Bewertung 6-7). Regel handofblood neu eingetragen (keine öffentlichen Regeln, 12 h).
+- TikTok geplant: 5 (14.12. 13/17/21 Uhr, 15.12. 13/17 Uhr) = 10/10. YouTube Kanal voll: 5 Clips nur als Entwurf (6b1d6393..., 6b1d6394..., 6b1d6395..., 6b1d6396..., 6b1d6397...).
+- Weiterhin: OpenAI-Key abgelaufen (lokales Whisper); alte YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-13
+- Nachgeholt: 2 YouTube (6b099738..., 24.12. 13:00; 6b099739..., 24.12. 19:00). Buffer meldete 8 geplante YouTube-Posts, 8 TikTok.
+- TikTok 8 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-13 (zweiter Lauf)
+- Nachgeholt: 1 YouTube (6b09973a..., 25.12. 13:00). Buffer: YouTube 9→10 geplant, TikTok 7 geplant.
+- TikTok 7 geplant (Vorrat): keine neuen VODs analysiert. Aufräumen + Hochladen ausgeführt.
+- Alte YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter (Status scheduled).
+
+## Automatik-Lauf 2026-12-14
+- Nachholen: YouTube-Platz 0 (Buffer meldet 10/10), 1 Eintrag zurückgestellt. TikTok 5 geplant → neue VODs analysiert.
+- Analysiert: Shlorox (2957537951, Just Chatting, kein GTA): 1 Clip Bewertung 6 → TikTok geplant 15.12. 21:00, YouTube nur Entwurf (Kanal voll); 1 Clip Bewertung 5 → Entwurf.
+- MckyTV (2957367619, Path of Exile): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter.
+
+## Automatik-Lauf 2026-12-14 (zweiter Lauf)
+- Nachholen: YouTube-Platz 0 (Buffer 10/10), 1 Eintrag zurückgestellt. TikTok 5 geplant → neue VODs analysiert.
+- Shlorox (2957537951-14400): 2 Clips Bewertung 6 → TikTok geplant 16.12. 13:00 / 17:00; YouTube nur Entwurf (Kanal voll). Krokodil-Clip ist nicht GTA (Titel ehrlich).
+- HandOfBlood (2956436415-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' / Tageslimit bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-15
+- Nachholen: YouTube-Platz 0 (Buffer 10/10), 2 Einträge bleiben offen. TikTok 4 geplant → neue VODs analysiert.
+- Regel zarbex neu recherchiert (keine öffentlichen Regeln, Standard 12 h).
+- zarbex (2958565853-0, ARK-Villa): 1 Clip Bewertung 6 → TikTok geplant 16.12. 21:00, YouTube nur Entwurf (Kanal voll).
+- HandOfBlood (2958575015-0): 1 Clip Bewertung 6 (ARK) → TikTok geplant 17.12. 13:00, YouTube Entwurf; 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-15 (zweiter Lauf)
+- Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
+- Aufgeräumt (1 alter Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-16
+- Nachholen: YouTube 1 Eintrag (28.12. 13:00) nachgeholt, 1 zurückgestellt (YouTube-Tageslimit). TikTok 4 geplant → 2 neue VODs analysiert.
+- HandOfBlood (2959389610-0, ARK): 2 Clips Bewertung 6 → TikTok geplant 17.12. 17:00 / 21:00; YouTube 1 geplant (29.12. 13:00), 1 Entwurf (Kanal/Tageslimit); 1 Clip Bewertung 5 → Entwurf.
+- Tolkin (2959346619-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-16 (zweiter Lauf)
+- Buffer: TikTok 5 geplant → 2 neue VODs analysiert. YouTube 10/10, nichts nachzuholen.
+- Regel trymacs neu recherchiert (keine öffentlichen Regeln, Standard 12 h).
+- trymacs (2958565438-0, ARK-Lan): 2 Clips Bewertung 6 → TikTok geplant 18.12. 13:00 / 17:00; 1 Clip Bewertung 5 → Entwurf. YouTube je Entwurf (Kanal voll).
+- Papaplatte (2959391514-0): 1 Clip Bewertung 6 → TikTok geplant 18.12. 21:00; 1 Clip Bewertung 5 → Entwurf. YouTube je Entwurf (Kanal voll).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-17
+- Buffer: TikTok 6 geplant (Vorrat voll) → keine neuen VODs analysiert. YouTube 10/10, nichts nachzuholen.
+- Aufgeräumt (0 Ordner gelöscht), Clips im Branch 'clips' aktualisiert.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter.
+
+## Automatik-Lauf 2026-12-17 (zweiter Lauf)
+- Buffer: TikTok 5 geplant, YouTube 7 → 1 YouTube-Eintrag nachgeholt (31.12. 13:00). 2 neue VODs analysiert.
+- trymacs (2958565438-14400): 1 Clip Bewertung 6 → TikTok geplant 19.12. 13:00; YouTube Entwurf (Tageslimit 31.12.). 1 Clip Bewertung 5 → Entwurf.
+- Papaplatte (2960334395-0): 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-18
+- Buffer: TikTok 4 geplant (Vorrat < 6), YouTube 8 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- Regel rumathra neu recherchiert (keine öffentlichen Regeln, Standard 12 h).
+- trymacs (2960280542-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Rumathra (2961143351-0): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-18 (zweiter Lauf)
+- Buffer: TikTok 3 geplant (Vorrat < 6), YouTube 8 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- trymacs (2960280542-14400): 1 Clip Bewertung 6 → TikTok geplant 19.12. 17:00, YouTube geplant 01.01.2027 13:00. 1 Clip Bewertung 5 → Entwurf (TikTok + YouTube).
+- Rumathra (2961143351-14400): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-19
+- Buffer: TikTok 2 geplant (Vorrat < 6), YouTube 9 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- trymacs (2960280542-28800): 1 Clip Bewertung 5, 1 Clip Bewertung 4 → Entwurf (TikTok + YouTube). Wenig Material.
+- Rumathra (2961143351-28800): 2 Clips Bewertung 5 → Entwurf (TikTok + YouTube). Wenig Material.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-19 (zweiter Lauf)
+- Buffer: TikTok 1 geplant (Vorrat < 6), YouTube 9 geplant, nichts nachzuholen. 2 neue VODs analysiert (andere Streamer als zuletzt).
+- Regel rewinside neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
+- HandOfBlood (2961211622-0): 2 Clips Bewertung 6 → TikTok geplant 20.12. 13:00 und 17:00; 1 Clip Bewertung 5 → Entwurf. YouTube: Tageslimit/Kanal voll, alle 3 als Entwurf.
+- Rewinside (2961215937-0): 1 Clip Bewertung 6 → TikTok geplant 20.12. 21:00; 1 Clip Bewertung 5 → Entwurf. YouTube beide als Entwurf (Buffer-Limit 1 pro Tag/Kanal voll).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-20
+- Buffer: TikTok 3 geplant (Vorrat < 6), YouTube 9 geplant, nichts nachzuholen. 2 neue VODs analysiert.
+- MckyTV (2962859576-0): Podcast/Gespräch, keine Clips mit Bewertung ≥ 5 → nichts erstellt.
+- Rumathra (2961143351-43200): Gespräch/Stream-Ende, keine brauchbaren Clips → nichts erstellt.
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-20 (zweiter Lauf)
+- Buffer: TikTok 2 geplant (Vorrat < 6), YouTube 7 geplant, nichts nachzuholen. 1 neues VOD analysiert.
+- Regel bastighg neu eingetragen (keine öffentlichen Regeln, Standard 12 h).
+- BastiGHG (2963071696-0): 2 Clips Bewertung 6 → TikTok geplant 21.12. 13:00 und 17:00; YouTube Clip 1 geplant 03.01.2027 13:00, Clip 2 als Entwurf (Buffer-Tageslimit 1 pro Tag).
+- Hinweis: YouTube-Posts mit Fehler 'media URL' bestehen weiter; OpenAI-Key abgelaufen (lokales Whisper).
+
+## Lauf 2026-12-21
+- VOD 2961211622-14400 (HandOfBlood): 3 Clips (7/6/6). TikTok 3 geplant (21.12. 21:00, 22.12. 13:00, 17:00); YouTube 1 geplant (04.01. 13:00), 2 Entwurf (Tageslimit YouTube erreicht bzw. Kanal voll).
+- VOD 2960355575-0 (Rumathra): Analyse nach Zeitlimit abgebrochen, nicht fertig, nächster Lauf.
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer mit Fehler "media URL not publicly accessible" – Clips fehlen evtl. im Branch clips.
+- Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper wird genutzt (langsam).
+
+## Lauf 2026-12-21
+- Analysiert: HandOfBlood (2961211622-28800), Rumathra (2960355575-0). 5 Clips (alle Bewertung 6).
+- TikTok: 5 geplant (22.–24.12.). YouTube: nur 1 geplant (05.01.2027, Kanal fast voll: 9/10), 4 als Entwurf angelegt.
+- Hinweis: Whisper-API-Key (OpenAI) abgelaufen (401), lokales Whisper genutzt.
+- Hinweis: 4 YouTube-Posts in Buffer (Zarbex/Rumathra, 11/2026) mit Fehler 'media URL not public' in Status scheduled.
+
+## Lauf 2026-12-22
+- Buffer: TikTok 7 geplant (Vorrat ≥ 6) → keine neuen VODs analysiert. YouTube 9 geplant. Nichts nachzuholen.
+- Aufgeräumt (2 alte Ordner gelöscht), Clips-Branch aktualisiert (105 Clips).
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer weiterhin mit Fehler "media URL not publicly accessible".
+
+## Lauf 2026-12-22 (2)
+- Buffer: TikTok 6 geplant (Vorrat ≥ 6) → keine neuen VODs analysiert. YouTube 11 geplant (4 davon mit Fehler 'media URL not publicly accessible'). Nichts nachzuholen.
+- Aufgeräumt, Clips-Branch aktualisiert.
+
+## Lauf 2026-12-23
+- TikTok-Vorrat 4 (<6) → 2 VODs analysiert: Rumathra (2960355575-14400), MckyTV (2965794584-0, schwaches Material).
+- 3 Clips: 2 TikTok geplant (24.12. 17:00/21:00, Bewertung 6), 1 TikTok-Entwurf (Bewertung 5). YouTube: Kanal voll (10/10), alle 3 als Entwurf.
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) in Buffer weiterhin mit Fehler "media URL not publicly accessible" (blockieren Plätze).
+- Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
+
+## Lauf 2026-12-23 (2)
+- TikTok-Vorrat 5 (<6) → 2 VODs analysiert: MckyTV (2965794584-14400), Rumathra (2960355575-28800).
+- 3 Clips: 1 TikTok geplant (25.12. 13:00, Bewertung 6), 2 TikTok-Entwürfe (Bewertung 5). YouTube: Kanal voll (11 inkl. 4 Fehler-Posts), alle 3 als Entwurf.
+- Hinweis: 4 YouTube-Posts (zarbex/Rumathra, 24.–31.12.) weiterhin mit Fehler "media URL not publicly accessible".
+- Hinweis: OpenAI-Key abgelaufen (Whisper 401), lokales Whisper genutzt.
+
+## Automatik-Lauf 2026-12-24
+- 2 VODs analysiert (mckytv 2966661886, tolkin 2966679106): keine Momente mit Bewertung >= 6 (Sub-Dank, Werbung, Gelaber), keine Clips erzeugt, beide als erledigt markiert.
+- Buffer: TikTok 3 geplant, YouTube 10 geplant (voll). Nachholen: nichts offen.
+- Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wird genutzt (langsam, ca. 10 min/VOD).
+- 6 YouTube-Posts (zarbex/rumathra 2941273430, 2940283974) in Buffer mit Fehler "media URL not publicly accessible", Faelligkeit ab 24.12. 12:00.
+
+## Automatik-Lauf 2026-12-24
+- Analysiert: MckyTV (2966661886-14400), Tolkin (2966679106-14400). Whisper über OpenAI abgelaufen (401), lokales Whisper genutzt.
+- TikTok: 5 geplant (25.12. 17/21 Uhr, 26.12. 13/17/21 Uhr), 1 Entwurf (Bewertung 5).
+- YouTube: 1 geplant (MckyTV, 09.01.2027 19:00), 5 Entwürfe, weil Buffer-Kanal fast voll (9 von 10 Slots belegt).
+- Hinweis: 4 geplante YouTube-Posts (zarbex/Rumathra, 24.–31.12.) tragen den Fehler "media URL not accessible" – Clips ggf. neu hochladen.
+- 2026-12-25: Lauf: TikTok 6 geplant (Vorrat), keine neuen VODs analysiert; nichts nachzuholen.
+
+## Automatik-Lauf 2026-12-25
+- VODs: noway4u_sir (2967710022), trymacs (2967632702). Regeln beider Streamer vorhanden (12 h Wartezeit).
+- TikTok: 5 geplant, 1 Entwurf (Trymacs „10 Minuten geflogen", Bewertung 5). YouTube: 1 geplant (NoWay4u_Sir 12.01.2027 13:00), 5 Entwürfe
+  (Buffer-Gratisplan: nur 1 YouTube-Post pro Tag, Kanal fast voll mit 8 geplanten, davon 2 mit Fehler „media URL not public": Zarbex 28./31.12.).
+- Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
