@@ -302,3 +302,4 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - TikTok: 5 geplant (25.12. 17/21 Uhr, 26.12. 13/17/21 Uhr), 1 Entwurf (Bewertung 5).
 - YouTube: 1 geplant (MckyTV, 09.01.2027 19:00), 5 Entwürfe, weil Buffer-Kanal fast voll (9 von 10 Slots belegt).
 - Hinweis: 4 geplante YouTube-Posts (zarbex/Rumathra, 24.–31.12.) tragen den Fehler "media URL not accessible" – Clips ggf. neu hochladen.
+- 2026-12-25: Lauf: TikTok 6 geplant (Vorrat), keine neuen VODs analysiert; nichts nachzuholen.
