@@ -292,6 +292,21 @@ def _belegt(feld: str) -> set[str]:
     return raus
 
 
+FOLGEN_TRICK = PROJEKT / "kanal" / "folgen_trick.json"
+
+
+def _folgen_trick_faellig(zeit_tt: str, cfg: dict) -> bool:
+    """Alle paar Tage (cloud.toml `folgen_trick_tage`, Standard 3) ein TikTok mit Haar + Folgen-Aufruf."""
+    tage = float(cfg.get("folgen_trick_tage", 3))
+    if tage <= 0:
+        return False
+    try:
+        letzter = json.loads(FOLGEN_TRICK.read_text(encoding="utf-8"))["letzter"]
+    except (OSError, ValueError, KeyError):
+        return True
+    return dt.datetime.fromisoformat(zeit_tt) - dt.datetime.fromisoformat(letzter) >= dt.timedelta(days=tage)
+
+
 def rendere(vid: str) -> Path:
     ordner = ARBEIT / vid
     meta = json.loads((ordner / "meta.json").read_text(encoding="utf-8"))
@@ -327,16 +342,20 @@ def rendere(vid: str) -> Path:
             c.ende = min(c.ende, info.dauer)
         w = transkript.transkribiere(audio, c.start, c.ende, audio_start, profil.sprache, ordner / "transkript")
         roh = quelle.lade_abschnitt(info, c.start, c.ende, ordner / "abschnitte" / f"{int(c.start)}_{int(c.ende)}.mp4")
+        zeit_tt = next(zeiten_tt) if c.bewertung >= AUTO_POST_AB else entwurf_zeit
+        trick = c.bewertung >= AUTO_POST_AB and _folgen_trick_faellig(zeit_tt, c_cfg)
         tmp = ordner / f"render_{nr:02d}"
-        render.rendere(roh, w, c.start, c.ende, c.hook, tmp, profil.layout, profil.facecam)
+        render.rendere(roh, w, c.start, c.ende, c.hook, tmp, profil.layout, profil.facecam, folgen_trick=trick)
+        if trick:
+            FOLGEN_TRICK.write_text(json.dumps({"letzter": zeit_tt}), encoding="utf-8")
         datei = ziel / f"{nr:02d}_{slug(c.titel_youtube or c.hook, 30)}.mp4"
         shutil.move(str(tmp / "clip.mp4"), datei)
         shutil.rmtree(tmp, ignore_errors=True)
         # YouTube sperrt Shorts über 60 s mit Urheberrechts-Anspruch weltweit (Content ID, z. B. ContentView).
         # Deshalb eigene YouTube-Fassung mit max. YT_MAX s: Ende (Pointe) bleibt, Anfang wird gekürzt.
         datei_yt = datei
-        if c.ende - c.start > YT_MAX:
-            yt_start = c.ende - YT_MAX
+        if trick or c.ende - c.start > YT_MAX:  # YouTube immer ohne Haar/Folgen-Aufruf
+            yt_start = max(c.start, c.ende - YT_MAX)
             tmp = ordner / f"render_{nr:02d}_yt"
             render.rendere(roh, w, yt_start, c.ende, c.hook, tmp, profil.layout, profil.facecam,
                            quelle_beginnt_bei=c.start)
@@ -348,7 +367,8 @@ def rendere(vid: str) -> Path:
         posts.append({
             "datei": datei.relative_to(PROJEKT).as_posix(),
             "datei_youtube": datei_yt.relative_to(PROJEKT).as_posix(),
-            "zeit": next(zeiten_tt) if c.bewertung >= AUTO_POST_AB else entwurf_zeit,  # TikTok
+            "zeit": zeit_tt,  # TikTok
+            "folgen_trick": trick,
             "zeit_youtube": next(zeiten_yt) if c.bewertung >= AUTO_POST_AB else entwurf_zeit,
             "titel_youtube": c.titel_youtube[:100],
             "titel_tiktok": c.titel_tiktok,

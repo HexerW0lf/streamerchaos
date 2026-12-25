@@ -11,6 +11,7 @@ post_uhrzeiten_tiktok = ["13:00", "17:00", "21:00"]
 post_uhrzeiten_youtube = ["13:00", "19:00"]
 # Pause: bis einschließlich diesem Tag nichts Neues planen (Nutzer-Wunsch 27.11.2026)
 pause_bis = "2026-11-28"
+folgen_trick_tage = 3  # alle 3 Tage ein TikTok mit Haar-Overlay + "Folg für mehr Clips" (0 = aus)
 
 # GTA-6-Woche (Release 19.11.2026): GTA-Streams zuerst, auch laufende Streams in Teilen,
 # englische Großstreamer (nur_gta_woche in watchlist.toml) aktiv, 5 Post-Slots pro Tag.
