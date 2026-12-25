@@ -303,3 +303,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - YouTube: 1 geplant (MckyTV, 09.01.2027 19:00), 5 Entwürfe, weil Buffer-Kanal fast voll (9 von 10 Slots belegt).
 - Hinweis: 4 geplante YouTube-Posts (zarbex/Rumathra, 24.–31.12.) tragen den Fehler "media URL not accessible" – Clips ggf. neu hochladen.
 - 2026-12-25: Lauf: TikTok 6 geplant (Vorrat), keine neuen VODs analysiert; nichts nachzuholen.
+
+## Automatik-Lauf 2026-12-25
+- VODs: noway4u_sir (2967710022), trymacs (2967632702). Regeln beider Streamer vorhanden (12 h Wartezeit).
+- TikTok: 5 geplant, 1 Entwurf (Trymacs „10 Minuten geflogen", Bewertung 5). YouTube: 1 geplant (NoWay4u_Sir 12.01.2027 13:00), 5 Entwürfe
+  (Buffer-Gratisplan: nur 1 YouTube-Post pro Tag, Kanal fast voll mit 8 geplanten, davon 2 mit Fehler „media URL not public": Zarbex 28./31.12.).
+- Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
