@@ -313,3 +313,4 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## 2026-12-26 Automatik-Lauf
 - TikTok-Vorrat voll (8 geplant, ≥6): keine neuen VODs analysiert. Nachholen: nichts offen.
 - Hinweis: 2 YouTube-Posts (zarbex, 6b0a6abb…, 6b0a6aba…) stehen mit Fehler 'media URL not public' (Clips gelöscht), dueAt 28./31.12.
+- 2026-12-26: Lauf: TikTok-Vorrat 7 geplant, keine neuen VODs analysiert; Nachholen leer; aufgeräumt.
