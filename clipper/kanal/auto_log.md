@@ -309,3 +309,7 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - TikTok: 5 geplant, 1 Entwurf (Trymacs „10 Minuten geflogen", Bewertung 5). YouTube: 1 geplant (NoWay4u_Sir 12.01.2027 13:00), 5 Entwürfe
   (Buffer-Gratisplan: nur 1 YouTube-Post pro Tag, Kanal fast voll mit 8 geplanten, davon 2 mit Fehler „media URL not public": Zarbex 28./31.12.).
 - Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
+
+## 2026-12-26 Automatik-Lauf
+- TikTok-Vorrat voll (8 geplant, ≥6): keine neuen VODs analysiert. Nachholen: nichts offen.
+- Hinweis: 2 YouTube-Posts (zarbex, 6b0a6abb…, 6b0a6aba…) stehen mit Fehler 'media URL not public' (Clips gelöscht), dueAt 28./31.12.
