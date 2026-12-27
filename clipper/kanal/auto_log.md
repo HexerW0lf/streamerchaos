@@ -319,3 +319,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VOD: tolkin (2969213635-0). TikTok-Vorrat war 5 (<6). Tolkin-Clips eher schwach: 1 TikTok geplant (28.12. 21:00, Bewertung 6), 1 TikTok-Entwurf (Bew. 5).
 - YouTube: beide Clips nur Entwurf (Kanal voll: 10 Slots, davon 2 mit Fehler "media URL not public": zarbex 28./31.12.).
 - Fehler: MckyTV (2969297860-0) Analyse abgebrochen (HuggingFace 429 Rate-Limit beim Whisper-Modell), beim nächsten Lauf erneut. OpenAI-Whisper-Key weiter abgelaufen (401).
+
+## Automatik-Lauf 2026-12-27
+- VOD 2969297860-0 (mckytv): 3 Clips. 1 geplant (TikTok 29.12. 13:00, YouTube 15.01. 13:00), 2 Entwürfe (Bewertung 5).
+- Nachholen: nichts offen. YouTube-Kanal fast voll (10/10), TikTok 6/10.
+- Hinweis: 2 YouTube-Posts von zarbex (28.12./31.12.) stehen in Buffer mit Fehler "media URL not publicly accessible" – manuell prüfen.
+- OpenAI-Key abgelaufen (Whisper 401), lokales Whisper wurde genutzt.
