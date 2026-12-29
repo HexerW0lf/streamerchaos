@@ -21,9 +21,9 @@ hook_beispiele = [
 ]
 
 # Länge in Sekunden. Für TikTok-Geld zählen nur Videos über 60 s.
-clip_min = 30
-clip_max = 80
-tiktok_ueber_60 = true
+clip_min = 15  # Test ab 29.12.2026: kurze Clips (15–30 s) für mehr Durchschauen
+clip_max = 30
+tiktok_ueber_60 = false  # Test: Follower wichtiger als Creator Rewards (>60 s)
 
 # blur = ganzes Bild mittig, unscharfer Hintergrund
 # crop = Mitte ausschneiden, bildfüllend

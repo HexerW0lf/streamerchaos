@@ -45,13 +45,17 @@ nicht genug gut sind) und lege für jeden Start und Ende fest.
 Regeln:
 - Länge {profil.clip_min}–{profil.clip_max} s.{tiktok}
 - Start und Ende in absoluten Sekunden, innerhalb des Kandidaten-Fensters (±10 s erlaubt).
-- Start kurz vor dem Aufbau, damit man versteht, was passiert. Ende direkt nach der Pointe/Reaktion, nicht mitten im Satz.
+- Kurz und knackig: Start so spät wie möglich, die erste Sekunde muss schon spannend sein (kein langer Aufbau,
+  nur so viel, dass man es versteht). Ende direkt nach der Pointe/Reaktion, nicht mitten im Satz. Lieber 18 s
+  voller Action als 30 s mit Leerlauf – viele sollen den Clip bis zum Ende oder zweimal schauen.
 - Ehrlich bleiben: Prüfe am Stream-Titel und Transkript, welches Spiel es wirklich ist. Ist es nicht
   {profil.spiel or 'das Profil-Spiel'}, dann Titel/Hashtags NICHT als {profil.spiel or 'dieses Spiel'} ausgeben, sondern das echte Spiel nennen.
 - Nur Momente, die ohne Vorwissen funktionieren. Langweiliges (Menüs, Warten, Werbung, Sponsoren) weglassen.
 - hook: Text, der in den ersten 3 Sekunden oben eingeblendet wird. Max. 8 Wörter, neugierig machend, nichts verraten, keine Lügen.
+  Gern als Frage an den Zuschauer oder als verrückte Behauptung, die man sehen will (z. B. "Würdest du das auch machen?").
+- titel_tiktok: endet mit einer kurzen Frage an die Zuschauer, die zum Kommentieren einlädt (z. B. "Wer hat hier recht?").
 - titel_youtube: max. 70 Zeichen, inkl. 1–2 passender Hashtags am Ende.
-- titel_tiktok: max. 100 Zeichen.
+- titel_tiktok: max. 100 Zeichen (inkl. Frage).
 - beschreibung: 1–2 Sätze, was passiert (ohne Pointe vorwegzunehmen).
 - hashtags: 4–6, aus diesen wählen/ergänzen: {' '.join(profil.hashtags)}
 - bewertung: 1–10, ehrlich und fair. Maßstab: 6 = solider, unterhaltsamer Moment, den man gern zu Ende schaut

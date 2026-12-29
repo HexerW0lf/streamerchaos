@@ -16,9 +16,9 @@ hook_beispiele = [
   "Der Chat konnte es nicht glauben",
 ]
 
-clip_min = 30
-clip_max = 80
-tiktok_ueber_60 = true
+clip_min = 15  # Test ab 29.12.2026: kurze Clips (15–30 s) für mehr Durchschauen
+clip_max = 30
+tiktok_ueber_60 = false  # Test: Follower wichtiger als Creator Rewards (>60 s)
 layout = "blur"
 
 hinweise = """
