@@ -338,3 +338,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: zarbex (2971260680-0, 2 Clips), trymacs (2971309714-0, 1 Clip). Kandidaten insgesamt schwach.
 - Geplant: 1 TikTok (zarbex, 29.12. 21:00, Bew. 6). Entwürfe: 5 (alle Bew. 5, dazu zarbex-YouTube Bew. 6, weil Buffer "YouTube-Tageslimit (0)" meldete / Kanal voll).
 - Hinweis: zarbex-YouTube-Post (31.12.) in Buffer weiter mit Fehler "media URL not public". Buffer-API-Credits 0. OpenAI-Key abgelaufen, lokales Whisper.
+
+## Automatik-Lauf 2026-12-29 (2)
+- VOD 2971260680-14400 (zarbex): 2 Clips. 1 TikTok geplant (30.12. 13:00, Bew. 6), 3 Entwürfe (TikTok Bew. 5, YouTube beide, da Kanal voll). TikTok-Vorrat war 1.
+- VOD 2971256443-0 (mckytv) fehlgeschlagen: Whisper-Modell-Download von HuggingFace gesperrt (Rate-Limit), nicht analysiert. Analyse dauerte ~25 min.
+- Buffer-API-Credits 0. zarbex-YouTube-Post mit "media URL not public" weiter offen.
