@@ -309,3 +309,32 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - TikTok: 5 geplant, 1 Entwurf (Trymacs „10 Minuten geflogen", Bewertung 5). YouTube: 1 geplant (NoWay4u_Sir 12.01.2027 13:00), 5 Entwürfe
   (Buffer-Gratisplan: nur 1 YouTube-Post pro Tag, Kanal fast voll mit 8 geplanten, davon 2 mit Fehler „media URL not public": Zarbex 28./31.12.).
 - Hinweis: OpenAI-Whisper-Key abgelaufen (401), lokales Whisper wurde genutzt.
+
+## 2026-12-26 Automatik-Lauf
+- TikTok-Vorrat voll (8 geplant, ≥6): keine neuen VODs analysiert. Nachholen: nichts offen.
+- Hinweis: 2 YouTube-Posts (zarbex, 6b0a6abb…, 6b0a6aba…) stehen mit Fehler 'media URL not public' (Clips gelöscht), dueAt 28./31.12.
+- 2026-12-26: Lauf: TikTok-Vorrat 7 geplant, keine neuen VODs analysiert; Nachholen leer; aufgeräumt.
+
+## 2026-12-27 Automatik-Lauf
+- VOD: tolkin (2969213635-0). TikTok-Vorrat war 5 (<6). Tolkin-Clips eher schwach: 1 TikTok geplant (28.12. 21:00, Bewertung 6), 1 TikTok-Entwurf (Bew. 5).
+- YouTube: beide Clips nur Entwurf (Kanal voll: 10 Slots, davon 2 mit Fehler "media URL not public": zarbex 28./31.12.).
+- Fehler: MckyTV (2969297860-0) Analyse abgebrochen (HuggingFace 429 Rate-Limit beim Whisper-Modell), beim nächsten Lauf erneut. OpenAI-Whisper-Key weiter abgelaufen (401).
+
+## Automatik-Lauf 2026-12-27
+- VOD 2969297860-0 (mckytv): 3 Clips. 1 geplant (TikTok 29.12. 13:00, YouTube 15.01. 13:00), 2 Entwürfe (Bewertung 5).
+- Nachholen: nichts offen. YouTube-Kanal fast voll (10/10), TikTok 6/10.
+- Hinweis: 2 YouTube-Posts von zarbex (28.12./31.12.) stehen in Buffer mit Fehler "media URL not publicly accessible" – manuell prüfen.
+- OpenAI-Key abgelaufen (Whisper 401), lokales Whisper wurde genutzt.
+
+## Automatik-Lauf 2026-12-28
+- VOD 2970178912-0 (mckytv): schwache Kandidaten (Transkript dünn), 1 Clip, Bewertung 5 → nur Entwurf (TikTok + YouTube). TikTok-Vorrat war 4 (<6), YouTube 10/10 voll. Nachholen: nichts offen.
+- Nur 1 VOD analysiert (Analyse dauert lange). Hinweis: 2 zarbex-YouTube-Posts mit Fehler "media URL not public" (28.12./31.12.) stehen weiter in Buffer. OpenAI-Key weiter abgelaufen, lokales Whisper genutzt.
+
+## Automatik-Lauf 2026-12-28 (2)
+- VOD 2970178912-14400 (mckytv): 1 Clip, Bewertung 5 → nur Entwurf (TikTok + YouTube). TikTok-Vorrat 3, YouTube voll. Nachholen: nichts offen. Zweites VOD wegen langer Analysezeit nicht analysiert.
+- Hinweis: zarbex-YouTube-Post (31.12.) in Buffer weiter mit Fehler "media URL not public". Buffer-API-Credits: 0. OpenAI-Key abgelaufen, lokales Whisper.
+
+## Automatik-Lauf 2026-12-29
+- VODs: zarbex (2971260680-0, 2 Clips), trymacs (2971309714-0, 1 Clip). Kandidaten insgesamt schwach.
+- Geplant: 1 TikTok (zarbex, 29.12. 21:00, Bew. 6). Entwürfe: 5 (alle Bew. 5, dazu zarbex-YouTube Bew. 6, weil Buffer "YouTube-Tageslimit (0)" meldete / Kanal voll).
+- Hinweis: zarbex-YouTube-Post (31.12.) in Buffer weiter mit Fehler "media URL not public". Buffer-API-Credits 0. OpenAI-Key abgelaufen, lokales Whisper.
