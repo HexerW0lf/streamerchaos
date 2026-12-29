@@ -333,3 +333,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 ## Automatik-Lauf 2026-12-28 (2)
 - VOD 2970178912-14400 (mckytv): 1 Clip, Bewertung 5 → nur Entwurf (TikTok + YouTube). TikTok-Vorrat 3, YouTube voll. Nachholen: nichts offen. Zweites VOD wegen langer Analysezeit nicht analysiert.
 - Hinweis: zarbex-YouTube-Post (31.12.) in Buffer weiter mit Fehler "media URL not public". Buffer-API-Credits: 0. OpenAI-Key abgelaufen, lokales Whisper.
+
+## Automatik-Lauf 2026-12-29
+- VODs: zarbex (2971260680-0, 2 Clips), trymacs (2971309714-0, 1 Clip). Kandidaten insgesamt schwach.
+- Geplant: 1 TikTok (zarbex, 29.12. 21:00, Bew. 6). Entwürfe: 5 (alle Bew. 5, dazu zarbex-YouTube Bew. 6, weil Buffer "YouTube-Tageslimit (0)" meldete / Kanal voll).
+- Hinweis: zarbex-YouTube-Post (31.12.) in Buffer weiter mit Fehler "media URL not public". Buffer-API-Credits 0. OpenAI-Key abgelaufen, lokales Whisper.
