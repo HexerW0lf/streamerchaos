@@ -343,3 +343,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VOD 2971260680-14400 (zarbex): 2 Clips. 1 TikTok geplant (30.12. 13:00, Bew. 6), 3 Entwürfe (TikTok Bew. 5, YouTube beide, da Kanal voll). TikTok-Vorrat war 1.
 - VOD 2971256443-0 (mckytv) fehlgeschlagen: Whisper-Modell-Download von HuggingFace gesperrt (Rate-Limit), nicht analysiert. Analyse dauerte ~25 min.
 - Buffer-API-Credits 0. zarbex-YouTube-Post mit "media URL not public" weiter offen.
+
+## Automatik-Lauf 2026-12-30
+- VODs: rumathra (2972137087-0, 1 Clip Bew. 5 → Entwurf TikTok+YouTube), mckytv (2972280035-0, 1 Clip Bew. 6). Kandidaten schwach.
+- Geplant: 1 TikTok (mckytv, 30.12. 21:00). Entwürfe: 3 (mckytv-YouTube + rumathra TikTok/YouTube).
+- WICHTIG: Buffer lehnt YouTube-Planung ab: "Automatic publishing to YouTube is not available on the Free plan right now" → mckytv-YouTube nur als Entwurf. Bestehende geplante YouTube-Posts könnten ebenfalls nicht veröffentlicht werden. Manuell prüfen.
+- OpenAI-Key abgelaufen (lokales Whisper), Buffer-API-Credits 0, zarbex-YouTube-Post (31.12.) weiter mit Fehler.
