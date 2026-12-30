@@ -349,3 +349,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - Geplant: 1 TikTok (mckytv, 30.12. 21:00). Entwürfe: 3 (mckytv-YouTube + rumathra TikTok/YouTube).
 - WICHTIG: Buffer lehnt YouTube-Planung ab: "Automatic publishing to YouTube is not available on the Free plan right now" → mckytv-YouTube nur als Entwurf. Bestehende geplante YouTube-Posts könnten ebenfalls nicht veröffentlicht werden. Manuell prüfen.
 - OpenAI-Key abgelaufen (lokales Whisper), Buffer-API-Credits 0, zarbex-YouTube-Post (31.12.) weiter mit Fehler.
+
+## Automatik-Lauf 2026-12-30 (2)
+- VODs: rumathra (2972137087-14400, 1 Clip Bew. 6), trymacs (2972249883-0, 1 Clip Bew. 5). Kandidaten schwach.
+- Geplant: 1 TikTok (rumathra, 31.12. 13:00). Entwürfe: 3 (rumathra-YouTube, da Buffer YouTube-Automatik im Free-Plan ablehnt; trymacs TikTok+YouTube, Bew. 5).
+- TikTok-Vorrat war 1. Nachholen: nichts offen. zarbex-YouTube-Post (31.12.) weiter mit Fehler "media URL not public". Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper).
