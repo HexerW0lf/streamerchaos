@@ -359,3 +359,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: tolkin (2972992904-0), rumathra (2973013560-0), je 1 Clip, beide Bew. 5 → 4 Entwürfe (TikTok+YouTube). Kandidaten schwach (Kommentar/Casting ohne Pointe).
 - Geplant (online): 0. Nachholen: nichts offen. TikTok-Vorrat war 1.
 - Weiter offen: zarbex-YouTube-Post (31.12.) mit "media URL not public"; Buffer-API-Credits 0; YouTube-Automatik im Free-Plan abgelehnt (geplante YouTube-Posts evtl. nicht veröffentlicht); OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-31 (2)
+- VODs: tolkin (2972992904-14400), rumathra (2973013560-14400): keine brauchbaren Clips (Orga-Gespräch, Giveaway, Gespräche ohne Pointe) → nichts gerendert/gepostet.
+- Geplant (online): 0, Entwürfe: 0. TikTok-Vorrat 0, Nachholen: nichts offen.
+- Weiter offen: YouTube-Automatik im Free-Plan abgelehnt (6 YouTube-Posts für Jan. geplant, evtl. nicht veröffentlicht), Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper).
