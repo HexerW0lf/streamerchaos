@@ -354,3 +354,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: rumathra (2972137087-14400, 1 Clip Bew. 6), trymacs (2972249883-0, 1 Clip Bew. 5). Kandidaten schwach.
 - Geplant: 1 TikTok (rumathra, 31.12. 13:00). Entwürfe: 3 (rumathra-YouTube, da Buffer YouTube-Automatik im Free-Plan ablehnt; trymacs TikTok+YouTube, Bew. 5).
 - TikTok-Vorrat war 1. Nachholen: nichts offen. zarbex-YouTube-Post (31.12.) weiter mit Fehler "media URL not public". Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2026-12-31
+- VODs: tolkin (2972992904-0), rumathra (2973013560-0), je 1 Clip, beide Bew. 5 → 4 Entwürfe (TikTok+YouTube). Kandidaten schwach (Kommentar/Casting ohne Pointe).
+- Geplant (online): 0. Nachholen: nichts offen. TikTok-Vorrat war 1.
+- Weiter offen: zarbex-YouTube-Post (31.12.) mit "media URL not public"; Buffer-API-Credits 0; YouTube-Automatik im Free-Plan abgelehnt (geplante YouTube-Posts evtl. nicht veröffentlicht); OpenAI-Key abgelaufen (lokales Whisper).
