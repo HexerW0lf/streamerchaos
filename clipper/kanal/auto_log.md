@@ -369,3 +369,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: zarbex (2973144887-0, 1 Clip Bew. 5), papaplatte (2973215859-0, 2 Clips Bew. 6 und 5). Kandidaten insgesamt schwach.
 - Geplant (online): 1 TikTok (papaplatte, 01.01. 21:00). Entwürfe: 5 (papaplatte-YouTube Bew. 6, da Buffer YouTube-Automatik im Free-Plan ablehnt; papaplatte Clip 2 und zarbex TikTok+YouTube, Bew. 5).
 - TikTok-Vorrat war 0, Nachholen: nichts offen. Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper). YouTube-Posts im Januar evtl. nicht veröffentlicht (Free-Plan).
+
+## Automatik-Lauf 2027-01-01 (2)
+- VODs: zarbex (2973144887-14400, 1 Clip Bew. 6), papaplatte (2973215859-14400, 1 Clip Bew. 6).
+- Geplant (online): 2 TikTok (02.01. 13:00 zarbex, 17:00 papaplatte). Entwürfe: 2 (YouTube, Buffer-Free-Plan lehnt YouTube-Automatik ab).
+- TikTok-Vorrat war 1, Nachholen: nichts offen. Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper). Geplante YouTube-Posts im Januar evtl. nicht veröffentlicht.
