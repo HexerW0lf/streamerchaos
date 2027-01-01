@@ -364,3 +364,8 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: tolkin (2972992904-14400), rumathra (2973013560-14400): keine brauchbaren Clips (Orga-Gespräch, Giveaway, Gespräche ohne Pointe) → nichts gerendert/gepostet.
 - Geplant (online): 0, Entwürfe: 0. TikTok-Vorrat 0, Nachholen: nichts offen.
 - Weiter offen: YouTube-Automatik im Free-Plan abgelehnt (6 YouTube-Posts für Jan. geplant, evtl. nicht veröffentlicht), Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper).
+
+## Automatik-Lauf 2027-01-01
+- VODs: zarbex (2973144887-0, 1 Clip Bew. 5), papaplatte (2973215859-0, 2 Clips Bew. 6 und 5). Kandidaten insgesamt schwach.
+- Geplant (online): 1 TikTok (papaplatte, 01.01. 21:00). Entwürfe: 5 (papaplatte-YouTube Bew. 6, da Buffer YouTube-Automatik im Free-Plan ablehnt; papaplatte Clip 2 und zarbex TikTok+YouTube, Bew. 5).
+- TikTok-Vorrat war 0, Nachholen: nichts offen. Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper). YouTube-Posts im Januar evtl. nicht veröffentlicht (Free-Plan).
