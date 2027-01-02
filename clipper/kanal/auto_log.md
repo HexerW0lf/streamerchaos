@@ -381,3 +381,9 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - YouTube: Buffer lehnt automatisches Veröffentlichen auf dem Free-Plan ab ("Automatic publishing to YouTube is not available on the Free plan"). 3 Posts als Entwurf angelegt (Buffer-IDs 6b388d3585d68a419c9bc47f, 6b388d36392b2fb2d31940ac, 6b388d365871fb99d5d10535), Wunschzeiten 16.1. 19:00, 17.1. 13:00, 17.1. 19:00. Manuell veröffentlichen oder Plan wechseln.
 - Transkription: OpenAI-Key abgelaufen (401), lokales Whisper genutzt.
 - Clips-Auswahl: Silvester-Reaktionsvideo von zarbex großteils verworfen (pauschale Beleidigungen).
+
+## Automatik-Lauf 2027-01-02 (Nachmittag)
+- VODs: 2974887196-14400 (zarbex, 3 Clips), 2974030602-14400 (tolkin, 2 Clips).
+- TikTok geplant: 4 (Tolkin 1, Zarbex 3). Tolkin-Clip 2 (Bewertung 5) nur Entwurf.
+- YouTube: Buffer lehnt automatisches Planen ab („Automatic publishing to YouTube is not available on the Free plan“). Alle 5 YouTube-Posts als Entwurf angelegt (Tolkin 2, Zarbex 3). Bereits geplante YouTube-Posts bleiben bestehen.
+- OpenAI-Whisper-Key abgelaufen (401), lokales Whisper als Ersatz genutzt.
