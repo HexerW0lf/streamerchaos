@@ -374,3 +374,10 @@ TikTok-Vorrat 6 geplant, keine neuen VODs analysiert; nur aufgeräumt.
 - VODs: zarbex (2973144887-14400, 1 Clip Bew. 6), papaplatte (2973215859-14400, 1 Clip Bew. 6).
 - Geplant (online): 2 TikTok (02.01. 13:00 zarbex, 17:00 papaplatte). Entwürfe: 2 (YouTube, Buffer-Free-Plan lehnt YouTube-Automatik ab).
 - TikTok-Vorrat war 1, Nachholen: nichts offen. Buffer-API-Credits 0, OpenAI-Key abgelaufen (lokales Whisper). Geplante YouTube-Posts im Januar evtl. nicht veröffentlicht.
+
+## 2027-01-02
+- VODs: 2974887196-0 (zarbex, 1 Clip), 2974030602-0 (tolkin, 2 Clips), alle Bewertung 6.
+- TikTok: 3 Clips in Buffer geplant (2.1. 21:00, 3.1. 13:00, 3.1. 17:00).
+- YouTube: Buffer lehnt automatisches Veröffentlichen auf dem Free-Plan ab ("Automatic publishing to YouTube is not available on the Free plan"). 3 Posts als Entwurf angelegt (Buffer-IDs 6b388d3585d68a419c9bc47f, 6b388d36392b2fb2d31940ac, 6b388d365871fb99d5d10535), Wunschzeiten 16.1. 19:00, 17.1. 13:00, 17.1. 19:00. Manuell veröffentlichen oder Plan wechseln.
+- Transkription: OpenAI-Key abgelaufen (401), lokales Whisper genutzt.
+- Clips-Auswahl: Silvester-Reaktionsvideo von zarbex großteils verworfen (pauschale Beleidigungen).
